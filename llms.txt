@@ -1,0 +1,129 @@
+# Agribusiness & Agriculture 3D Props
+
+> 77 free low poly 3D models of Brazilian agribusiness and agriculture in glTF/GLB, public domain (CC0 1.0), by Kayque Rotondo. Real-world scale in meters, Y up, front +Z, vertex colors.
+
+- Download page: https://kkyqr.itch.io/agribusiness-agriculture-3d-props
+- Source: https://github.com/kayquer/agribusiness-agriculture-3d-props
+- Catalog (JSON): catalog.json
+
+## Sugarcane and ethanol
+
+- [Sugarcane mill](models/sugarcane_mill.glb): Sugar and ethanol mill: long crushing hall, boiler house with two brick chimneys, distillery tanks and columns, bagasse pile with its conveyor and a cane trailer at the feed table
+- [Sugarcane road train](models/sugarcane_road_train.glb): Truck tractor with two cage trailers loaded with chopped cane, assembled as one model (26 m)
+- [Sugarcane harvester](models/sugarcane_harvester.glb): Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right
+- [Cane haul-out wagon](models/sugarcane_haul_out_wagon.glb): Tractor pulling the tall tipping wagon full of cane that runs beside the harvester
+
+## Grain and soybean
+
+- [Combine harvester](models/combine_harvester.glb): Combine with a 9.2 m header and reel, grain tank on top and the unloading auger folded along the side
+- [Combine harvester unloading](models/combine_harvester_unloading.glb): The same combine with the unloading auger swung out to the left
+- [Tractor with grain cart](models/tractor_with_grain_cart.glb): Tractor pulling a grain cart with the unloading auger and the cover
+- [Grain warehouse](models/grain_warehouse.glb): 20 × 12 m galvanized sheet warehouse with a gable roof, sliding doors, roof fans, covered intake pit at the front and a conveyor up the side
+- [Grain dryer](models/grain_dryer.glb): Dryer column with bands and hood, bucket elevator with spouts, a holding silo and the wood-fired furnace with its chimney
+- [Silo bag](models/silo_bag.glb): Long white plastic grain bag lying on the ground, with fold marks and soil along the base
+- [Grain train](models/grain_train.glb): Long-hood diesel locomotive and three hopper wagons loaded with grain, on 1.6 m gauge (59 m)
+- [Grain silo battery](models/grain_silo_battery.glb): Four corrugated steel grain bins (9.2 m across, 14 m to the peak) with stiffeners, cone roofs and aeration fans; bucket elevator in a 29 m lattice tower, distribution spouts down to each bin, catwalk across the tops, caged ladders, discharge conveyor and a covered intake pit (44 × 21 m)
+- [Grain road train (B-double truck)](models/grain_road_train.glb): Generic cab-over 6x4 truck tractor with two high-sided grain semi-trailers with stakes and a tied-down blue tarp, 9 axles, 26 m long
+- [Truck tipper at a grain intake](models/truck_tipper_grain_intake.glb): 12.8 m tipping platform raised by two telescopic rams, with a grain truck tilted back and pouring soybeans through its tailgate onto the intake pit grate; concrete base with ramp, hydraulic unit, operator booth, outgoing conveyor and a 10.6 m steel roof
+- [Soybean field plot](models/soybean_field_plot.glb): 20 × 20 m piece of crop field on red soil with no-till straw, 40 soybean rows 0.5 m apart and 0.6 m tall, and the dirt farm track with tire ruts and grass along the edge
+- [Corn field plot](models/corn_field_plot.glb): 16 × 16 m piece of crop field with 18 corn rows 0.9 m apart and 2.4 m tall, tassels on top, whole plants with ears and leaves at the edge, straw and the dirt farm track
+
+## Cotton
+
+- [Cotton picker with round module builder](models/cotton_picker_round_module.glb): Generic cotton picker with six row units at the front, air ducts up to the accumulator basket, cab, 1.9 m dual front wheels, the round module chamber at the back and a wrapped module on the handler (12 m)
+- [Cotton modules](models/cotton_round_modules.glb): Five round cotton modules (2.3 m) wrapped in plain plastic, four in a row and one set apart, and an 11 m rectangular module of pressed seed cotton under a tarp tied with ropes and sandbags
+
+## Beef cattle
+
+- [Cattle corral](models/cattle_corral.glb): 16 × 12 m board corral with a divider, open gate, covered squeeze chute, loading ramp, salt trough and round water trough
+- [Cattle truck](models/cattle_truck.glb): Truck with a slatted board body and rear doors
+- [Salt trough](models/salt_trough.glb): Covered wooden trough for cattle salt
+- [Farm gate](models/farm_gate.glb): Five-board gate with the Z brace, swung open, posts and the start of the wire fences
+- [Cattle scale](models/cattle_scale.glb): Tube cage on a weighing platform, guillotine gates at both ends, sheet roof, the scale keeper's booth with a blank dial and the start of the alleys
+- [Bunker silo](models/bunker_silo.glb): Sloped concrete walls with buttresses, silage covered with a tarp held down by old tires, open front showing the cut face
+- [Hay bales](models/hay_bales.glb): Pyramid of round hay bales, a stack of small square bales with their twine and two wrapped silage bales
+- [Cattle grid](models/cattle_grid.glb): Pit with rails laid across, concrete beams and white wing posts
+- [Nelore cattle herd](models/nelore_cattle_herd.glb): Nelore cattle, the white zebu with hump, dewlap and droopy ears: a bull with a tall hump and grey forequarters, three cows (one grazing) and a cream calf, with grass tufts (~7 × 6 m)
+- [Cattle feedlot](models/cattle_feedlot.glb): 26 × 16 m feedlot: two dirt-floor pens with pipe fences, a long covered concrete feed bunk with the neck rail and feed, concrete apron, feed alley, a water trough on the divider, a shade cloth in each pen and nine Nelore steers
+- [Horses at a hitching rail](models/horses_at_hitching_rail.glb): Two horses tied by the halter to a wooden hitching rail: a dun with black mane and lower legs wearing a plain leather saddle and a bare grey, plus a board trough with corn (~6 × 5 m)
+- [Windmill water pump](models/windmill_water_pump.glb): 11 m farm windmill: galvanized lattice tower with a ladder, 3.2 m wheel with 18 blades, tail vane, pump rod and pump at the base, a round concrete water reservoir and a cattle water trough with a Nelore cow drinking
+
+## Dairy, poultry and fish
+
+- [Poultry house (broiler barn)](models/poultry_house_broiler_barn.glb): 60 × 12 m broiler house: low wall, pillars, plain yellow side curtains, fiber cement gable roof, seven exhaust fans at one end, evaporative cooling pads at the other, two feed bins with their augers and a fiberglass water tank on a tower
+- [Herringbone milking parlor](models/dairy_milking_parlor.glb): Herringbone milking parlor under a 12 × 9 m open roof: concrete platforms with ramps on both sides of the pit, stainless rails and milk line, seven Holstein cows with milking units, a masonry milk room and the stainless bulk milk cooling tank with its condensing unit
+- [Fish farm pond](models/fish_farm_pond.glb): Dug fish pond with an 18 × 11 m water surface and grassy earth dikes (32 × 20 m overall), cattails in the corners, two floating paddlewheel aerators with foam, a wooden pier, a floating feeding ring, power poles and the small feed shed with sacks
+
+## Smallholding
+
+- [Chicken coop](models/chicken_coop.glb): Board coop on legs with a lean-to roof, slatted ramp, nest boxes on the side, wire-mesh run with a small gate, feeder, waterer and seven chickens
+- [Pigsty](models/pigsty.glb): Three pens with plastered low walls, lean-to roof over the back, concrete troughs, board gates and the pigs, including a sow with three piglets
+- [Monjolo (water-powered pounder)](models/monjolo_water_pounder.glb): Long beam pivoting between two posts, the trough at the back that fills from the water chute, the pestle in the mortar and a small thatched shelter
+- [Water wheel](models/water_wheel_mill.glb): 5.6 m wooden overshot wheel with buckets, the elevated chute on trestles, a stone channel and the small cornmeal mill house
+- [Cassava flour house](models/cassava_flour_house.glb): Open thatched shed with a brick oven and wide roasting pan, grating wheel with the grater, screw press, piled cassava roots and flour sacks
+- [Ox cart](models/ox_cart.glb): Solid wooden wheels with crescent cutouts, board deck with side stakes, a load of firewood, the pole resting on a forked stick and the yoke at its tip
+- [Apiary with beehives](models/apiary_beehives.glb): Apiary with six standard beehives in a row on stands (brood box, honey supers with hand holds, metal lid and a brick), a smoker, stacked empty supers, a wire fence with a small gate, flowering shrubs and grass (~11 × 6 m)
+
+## Coffee
+
+- [Coffee drying yard](models/coffee_drying_yard.glb): Concrete yard with coffee drying in strips and windrows, a folded black tarp and a wooden rake
+- [Empty drying yard](models/empty_drying_yard.glb): The same yard without coffee (rainy season): concrete, rake and folded tarp
+- [Coffee dryer](models/coffee_dryer.glb): Rotary sheet-metal drum on a stand under a gable shed, brick furnace with chimney, loading hopper and coffee sacks
+- [Coffee storehouse](models/coffee_storehouse.glb): Two-storey coffee storehouse: stone basement, board upper floor, outside stairs and stacked sacks
+- [Straddle coffee harvester](models/coffee_harvester_straddle.glb): Self-propelled coffee harvester that straddles the row: 4 m high inverted-U frame on four wheels, cab up top on the left, two vibrating rod drums inside the tunnel, catching scales at the bottom, cleaning fan and the elevator with the unloading spout out to the right
+- [Coffee plantation rows](models/coffee_plantation_rows.glb): 20 × 20 m coffee field on red soil: six rows of 2 to 2.5 m coffee shrubs with red and yellow cherries showing, 3.5 m dirt alleys, a farm track at the front with tire ruts and a harvest tarp spread under the shrubs with fallen cherries, a sieve and a sack
+
+## Fruit and cocoa
+
+- [Orange orchard at harvest](models/orange_orchard_harvest.glb): 21 × 20 m orchard with three rows of round dark green orange trees full of fruit, grass alleys and bare soil under the canopies, three raffia bulk bags in the alley (two full, one half full), a picking ladder leaning into a tree and the picker's bag
+- [Cocoa drying barge](models/cocoa_drying_barge.glb): Cocoa drying platform from southern Bahia: masonry storeroom below, 6 × 10 m plank deck 2.4 m off the ground with cocoa beans drying in the sun and raked ridges, rails running on into trestles at the back and the sliding zinc roof, half open; three cocoa trees with the pods growing on the trunk
+
+## Forestry
+
+- [Seedling plot](models/eucalyptus_seedling_plot.glb): Prepared soil with rows of freshly planted eucalyptus seedlings on the contour
+- [Eucalyptus plantation](models/eucalyptus_plantation.glb): 20 × 20 m planted eucalyptus stand: seven rows of ten trees (3 × 2 m spacing), 17 to 20 m tall, straight pale trunks with old bark at the base, tall narrow grey-green crowns and leaf litter on the ground
+- [Forestry harvester](models/forestry_harvester.glb): Tracked harvester: swing platform with engine and counterweight, cab with guard grilles on the front and side, boom and stick with hydraulic cylinders and the harvester head (feed rollers, delimbing knives and saw bar) holding a 5 m eucalyptus log
+- [Forwarder with logs](models/forwarder_with_logs.glb): Articulated 8-wheel forwarder on bogies: engine and cab at the front, rear frame with stakes and the headboard, a load of 27 five-metre eucalyptus logs and the folded crane with the grapple resting on the load
+- [Charcoal kilns](models/charcoal_kilns.glb): Battery of five brick beehive charcoal kilns (3.2 m domes) on sooty ground: arched doors open or sealed with clay, draught holes around the base, light smoke from the two kilns that are burning, a stack of eucalyptus firewood between posts and a charcoal heap with raffia sacks
+
+## Seedlings and greenhouse
+
+- [Seedling nursery](models/seedling_nursery.glb): Shade-cloth nursery on a wooden frame, raised beds of seedling tubes and a fiberglass water tank on a tower
+- [Greenhouse](models/greenhouse.glb): 8 × 18 m arched greenhouse: galvanized tubes, plastic film on the roof and ends, rolled-up side curtains and three vegetable beds inside
+
+## Machinery
+
+- [Tractor with planter](models/tractor_with_planter.glb): Wheeled tractor pulling the planter folded for transport (3.4 m)
+- [Tractor with open planter](models/tractor_with_open_planter.glb): The same tractor with the planter unfolded: 9 rows over 9 m, fertilizer hopper and gauge wheels
+- [Tractor with disc harrow](models/tractor_with_disc_harrow.glb): Wheeled tractor pulling an offset disc harrow: V frame, two crossed gangs of ten discs and transport wheels
+- [Tractor with round baler](models/tractor_with_round_baler.glb): Tractor pulling a round baler (pickup at the front, rounded chamber) with a freshly dropped hay bale behind
+- [Self-propelled sprayer](models/self_propelled_sprayer.glb): High-clearance sprayer with the cab at the front, white tank and the boom folded along the sides
+- [Sprayer with open boom](models/sprayer_with_open_boom.glb): The same sprayer with the truss boom open (30 m)
+
+## Irrigation and energy
+
+- [Center pivot (one span)](models/center_pivot_irrigation.glb): Pivot point tower, a 50 m span with truss and hanging sprinklers, a two-wheel drive tower and the 12 m overhang (the arm runs along +X)
+- [Rural solar power plant](models/rural_solar_power_plant.glb): Ground-mounted solar farm: three rows of 28 tilted modules on posts and rails, string inverters at the row ends, a concrete equipment cabin, a pole with the transformer and a chain-link fence with barbed wire and a double gate (25 × 20 m)
+- [Biogas digester](models/biogas_digester.glb): Covered lagoon digester: grassy embankment, black liner anchored along the edge and the inflated biogas dome (14 × 8 m), inlet and outlet boxes, gas pipe with filter and blower, a lit flare and the block shelter with the gas generator set
+- [Hose reel irrigator](models/hose_reel_irrigator.glb): Two-wheel travelling hose reel with a 3.5 m spoked drum and the PE hose wound on it, hose guide, turbine drive, drawbar and the hydrant inlet; the hose laid out on the ground to the cart carrying the big sprinkler gun
+
+## Agricultural aviation
+
+- [Crop duster plane](models/crop_duster_plane.glb): Low-wing 13 m single-seat spray plane, hopper ahead of the cockpit, spray boom on the trailing edge, fixed landing gear and a two-blade propeller with yellow tips
+- [Spraying drone](models/spraying_drone.glb): Six-rotor drone with two-blade propellers, tank, spray bar and landing legs
+
+## Farmstead and roadside
+
+- [Roadside shop](models/roadside_shop.glb): Small shop with a covered porch, open counter, blank sign, cane juice press, cane bundle, bench and drums
+- [Chapel](models/rural_chapel.glb): Rural chapel with bell tower, arched door, cross and a wayside cross in the churchyard
+- [Rural school](models/rural_school.glb): One-room school with porch, windows, flagpole and yard gate
+- [Tire repair shop](models/tire_repair_shop.glb): Open masonry shed with a sheet roof, tire stacks, compressor, drum and a painted tire sign
+- [Farm sign](models/farm_sign.glb): Blank farm entrance sign on two posts
+- [Farmhouse with veranda](models/farmhouse_with_veranda.glb): Single-storey whitewashed 13 × 8.5 m house on a stone base, wraparound veranda with columns, low wall and red floor, hip roof of clay tiles, windows and doors with blue shutters, front steps, wood-stove chimney, hammock, bench, flower beds, two royal palms and a mango tree
+- [Machinery shed with workshop](models/machinery_shed_workshop.glb): Open 14 × 12 m shed with steel columns, arched roof on curved trusses and a sheet-metal back wall; block workshop in the corner with a roll-up door, windows, workbench and tool board; inside, a tractor, drums, tires, fuel cans and a pallet of fertilizer
+- [Farm fuel station](models/farm_fuel_station.glb): Horizontal above-ground diesel tank (4.6 m) on concrete saddles inside a containment basin, with ladder, walkway, manhole and vent; pipe to the pump on its island with hose and nozzle, gable canopy, fire extinguishers and an oil drum
+- [Rural water tower](models/rural_water_tower.glb): Whitewashed cylindrical tank with a conical lid on a four-column concrete tower with tie beams (13 m), railing, caged ladder, supply and outlet pipes with a valve, a well with a centrifugal pump under a small roof and the control box on a pole
+
+## Diorama
+
+- [Brazilian farm diorama](models/brazilian_farm_diorama.glb): Farm diorama on a block of land with the soil layers showing on the sides: farmhouse, corral, grain warehouse and silos, soybean, sugarcane and coffee fields, center pivot, pond, dirt road and the machines at work

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos estão em domínio público)."
+title: "Agribusiness & Agriculture 3D Props: 77 low poly Brazilian farm models in glTF/GLB"
+type: dataset
+authors:
+  - given-names: Kayque
+    family-names: Rotondo
+    alias: kayquer
+repository-code: "https://github.com/kayquer/agribusiness-agriculture-3d-props"
+url: "https://github.com/kayquer/agribusiness-agriculture-3d-props"
+license: CC0-1.0
+abstract: "77 low poly 3D models of Brazilian agribusiness and agriculture (sugarcane, grain and soybean, cotton, cattle, dairy, poultry, fish, coffee, fruit, cocoa, forestry, machinery, irrigation, energy, agricultural aviation, farmstead) and a farm diorama, in binary glTF 2.0 (.glb) with vertex colors, 64 px textures, previews and a JSON catalog. Public domain (CC0)."
+keywords:
+  - agribusiness
+  - agriculture
+  - farm
+  - 3d props
+  - 3d models
+  - low poly
+  - brazil
+  - sugarcane
+  - soybean
+  - coffee
+  - cotton
+  - cattle
+  - tractor
+  - combine harvester
+  - farm machinery
+  - diorama
+  - gltf
+  - glb
+  - game assets
+  - cc0

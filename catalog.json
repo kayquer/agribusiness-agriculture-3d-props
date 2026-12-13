@@ -1,0 +1,1397 @@
+{
+ "title": "Agribusiness & Agriculture 3D Props",
+ "license": "CC0-1.0",
+ "author": "Kayque Rotondo",
+ "units": "meters",
+ "up_axis": "Y",
+ "front": "+Z",
+ "count": 77,
+ "models": [
+  {
+   "id": "sugarcane_mill",
+   "name": "Sugarcane mill",
+   "section": "Sugarcane and ethanol",
+   "description": "Sugar and ethanol mill: long crushing hall, boiler house with two brick chimneys, distillery tanks and columns, bagasse pile with its conveyor and a cane trailer at the feed table",
+   "file": "models/sugarcane_mill.glb",
+   "preview": "previews/sugarcane_mill.png",
+   "triangles": 5428,
+   "size_kb": 717.7,
+   "bounding_box_m": {
+    "width": 59.1,
+    "height": 44.6,
+    "depth": 38.1
+   },
+   "name_pt": "Usina de cana",
+   "section_pt": "Cana-de-açúcar",
+   "description_pt": "Usina de açúcar e etanol: moenda em galpão comprido, caldeira com duas chaminés de tijolo, destilaria com tanques e colunas, pilha de bagaço com a esteira e um reboque de cana na mesa alimentadora"
+  },
+  {
+   "id": "sugarcane_road_train",
+   "name": "Sugarcane road train",
+   "section": "Sugarcane and ethanol",
+   "description": "Truck tractor with two cage trailers loaded with chopped cane, assembled as one model (26 m)",
+   "file": "models/sugarcane_road_train.glb",
+   "preview": "previews/sugarcane_road_train.png",
+   "triangles": 8364,
+   "size_kb": 1093.8,
+   "bounding_box_m": {
+    "width": 2.98,
+    "height": 4.137,
+    "depth": 25.9
+   },
+   "name_pt": "Caminhão canavieiro (treminhão)",
+   "section_pt": "Cana-de-açúcar",
+   "description_pt": "Cavalo mecânico com dois reboques de gaiola carregados de cana picada, montado inteiro (26 m)"
+  },
+  {
+   "id": "sugarcane_harvester",
+   "name": "Sugarcane harvester",
+   "section": "Sugarcane and ethanol",
+   "description": "Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right",
+   "file": "models/sugarcane_harvester.glb",
+   "preview": "previews/sugarcane_harvester.png",
+   "triangles": 1046,
+   "size_kb": 144.6,
+   "bounding_box_m": {
+    "width": 4.76,
+    "height": 5.545,
+    "depth": 10.95
+   },
+   "name_pt": "Colhedora de cana",
+   "section_pt": "Cana-de-açúcar",
+   "description_pt": "Colhedora de esteiras com divisores de linha em espiral, cortador de pontas, cabine na frente, extrator de palha e o elevador de descarga para o lado direito"
+  },
+  {
+   "id": "sugarcane_haul_out_wagon",
+   "name": "Cane haul-out wagon",
+   "section": "Sugarcane and ethanol",
+   "description": "Tractor pulling the tall tipping wagon full of cane that runs beside the harvester",
+   "file": "models/sugarcane_haul_out_wagon.glb",
+   "preview": "previews/sugarcane_haul_out_wagon.png",
+   "triangles": 3046,
+   "size_kb": 408.3,
+   "bounding_box_m": {
+    "width": 3.2,
+    "height": 3.387,
+    "depth": 9.9
+   },
+   "name_pt": "Transbordo de cana",
+   "section_pt": "Cana-de-açúcar",
+   "description_pt": "Trator puxando o carrinho alto de caçamba basculante cheio de cana, que acompanha a colhedora"
+  },
+  {
+   "id": "combine_harvester",
+   "name": "Combine harvester",
+   "section": "Grain and soybean",
+   "description": "Combine with a 9.2 m header and reel, grain tank on top and the unloading auger folded along the side",
+   "file": "models/combine_harvester.glb",
+   "preview": "previews/combine_harvester.png",
+   "triangles": 1604,
+   "size_kb": 216.5,
+   "bounding_box_m": {
+    "width": 9.3,
+    "height": 4.986,
+    "depth": 9.47
+   },
+   "name_pt": "Colhedora de grãos",
+   "section_pt": "Grãos",
+   "description_pt": "Colhedora com plataforma de 9,2 m e molinete na frente, tanque de grãos em cima e o tubo descarregador dobrado no lado"
+  },
+  {
+   "id": "combine_harvester_unloading",
+   "name": "Combine harvester unloading",
+   "section": "Grain and soybean",
+   "description": "The same combine with the unloading auger swung out to the left",
+   "file": "models/combine_harvester_unloading.glb",
+   "preview": "previews/combine_harvester_unloading.png",
+   "triangles": 1604,
+   "size_kb": 216.6,
+   "bounding_box_m": {
+    "width": 10.286,
+    "height": 4.986,
+    "depth": 9.47
+   },
+   "name_pt": "Colhedora de grãos descarregando",
+   "section_pt": "Grãos",
+   "description_pt": "A mesma colhedora com o tubo descarregador aberto para a esquerda"
+  },
+  {
+   "id": "tractor_with_grain_cart",
+   "name": "Tractor with grain cart",
+   "section": "Grain and soybean",
+   "description": "Tractor pulling a grain cart with the unloading auger and the cover",
+   "file": "models/tractor_with_grain_cart.glb",
+   "preview": "previews/tractor_with_grain_cart.png",
+   "triangles": 2406,
+   "size_kb": 325.8,
+   "bounding_box_m": {
+    "width": 3.65,
+    "height": 4.031,
+    "depth": 10.543
+   },
+   "name_pt": "Trator com carreta graneleira",
+   "section_pt": "Grãos",
+   "description_pt": "Trator puxando a carreta graneleira de transbordo, com a rosca de descarga e a lona"
+  },
+  {
+   "id": "grain_warehouse",
+   "name": "Grain warehouse",
+   "section": "Grain and soybean",
+   "description": "20 × 12 m galvanized sheet warehouse with a gable roof, sliding doors, roof fans, covered intake pit at the front and a conveyor up the side",
+   "file": "models/grain_warehouse.glb",
+   "preview": "previews/grain_warehouse.png",
+   "triangles": 1792,
+   "size_kb": 242,
+   "bounding_box_m": {
+    "width": 21.35,
+    "height": 12,
+    "depth": 14.944
+   },
+   "name_pt": "Armazém graneleiro",
+   "section_pt": "Grãos",
+   "description_pt": "Armazém de chapa galvanizada de 20 × 12 m com telhado de duas águas, portões de correr, ventiladores no alto, moega coberta na frente e a correia subindo pelo lado"
+  },
+  {
+   "id": "grain_dryer",
+   "name": "Grain dryer",
+   "section": "Grain and soybean",
+   "description": "Dryer column with bands and hood, bucket elevator with spouts, a holding silo and the wood-fired furnace with its chimney",
+   "file": "models/grain_dryer.glb",
+   "preview": "previews/grain_dryer.png",
+   "triangles": 740,
+   "size_kb": 106.7,
+   "bounding_box_m": {
+    "width": 10.54,
+    "height": 18.35,
+    "depth": 6.7
+   },
+   "name_pt": "Secador de grãos",
+   "section_pt": "Grãos",
+   "description_pt": "Coluna do secador com faixas e coifa, elevador de canecas com as bicas, silo-pulmão ao lado e a fornalha de lenha com a chaminé"
+  },
+  {
+   "id": "silo_bag",
+   "name": "Silo bag",
+   "section": "Grain and soybean",
+   "description": "Long white plastic grain bag lying on the ground, with fold marks and soil along the base",
+   "file": "models/silo_bag.glb",
+   "preview": "previews/silo_bag.png",
+   "triangles": 780,
+   "size_kb": 105.4,
+   "bounding_box_m": {
+    "width": 26.3,
+    "height": 2.7,
+    "depth": 3
+   },
+   "name_pt": "Silo-bolsa",
+   "section_pt": "Grãos",
+   "description_pt": "Bolsa de plástico branco comprida, deitada no chão, com as marcas da dobra e a terra encostada"
+  },
+  {
+   "id": "grain_train",
+   "name": "Grain train",
+   "section": "Grain and soybean",
+   "description": "Long-hood diesel locomotive and three hopper wagons loaded with grain, on 1.6 m gauge (59 m)",
+   "file": "models/grain_train.glb",
+   "preview": "previews/grain_train.png",
+   "triangles": 1852,
+   "size_kb": 247.3,
+   "bounding_box_m": {
+    "width": 3.09,
+    "height": 4.527,
+    "depth": 59.342
+   },
+   "name_pt": "Trem graneleiro",
+   "section_pt": "Grãos",
+   "description_pt": "Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (59 m)"
+  },
+  {
+   "id": "grain_silo_battery",
+   "name": "Grain silo battery",
+   "section": "Grain and soybean",
+   "description": "Four corrugated steel grain bins (9.2 m across, 14 m to the peak) with stiffeners, cone roofs and aeration fans; bucket elevator in a 29 m lattice tower, distribution spouts down to each bin, catwalk across the tops, caged ladders, discharge conveyor and a covered intake pit (44 × 21 m)",
+   "file": "models/grain_silo_battery.glb",
+   "preview": "previews/grain_silo_battery.png",
+   "triangles": 5850,
+   "size_kb": 761.8,
+   "bounding_box_m": {
+    "width": 43.356,
+    "height": 33.5,
+    "depth": 20.597
+   },
+   "name_pt": "Bateria de silos metálicos",
+   "section_pt": "Grãos",
+   "description_pt": "Quatro silos de chapa ondulada (9,2 m de diâmetro, 14 m até o pico) com montantes, teto cônico e aerador; elevador de canecas na torre treliçada de 29 m, bicas descendo para cada silo, passarela no alto, escadas com gaiola, correia de descarga e moega coberta (44 × 21 m)"
+  },
+  {
+   "id": "grain_road_train",
+   "name": "Grain road train (B-double truck)",
+   "section": "Grain and soybean",
+   "description": "Generic cab-over 6x4 truck tractor with two high-sided grain semi-trailers with stakes and a tied-down blue tarp, 9 axles, 26 m long",
+   "file": "models/grain_road_train.glb",
+   "preview": "previews/grain_road_train.png",
+   "triangles": 7980,
+   "size_kb": 1046.1,
+   "bounding_box_m": {
+    "width": 3.16,
+    "height": 4,
+    "depth": 26.073
+   },
+   "name_pt": "Bitrem graneleiro",
+   "section_pt": "Grãos",
+   "description_pt": "Cavalo mecânico 6x4 de cabine genérica com dois semirreboques graneleiros de laterais altas e fueiros, lona azul amarrada por cima, 9 eixos e 26 m de comprimento"
+  },
+  {
+   "id": "truck_tipper_grain_intake",
+   "name": "Truck tipper at a grain intake",
+   "section": "Grain and soybean",
+   "description": "12.8 m tipping platform raised by two telescopic rams, with a grain truck tilted back and pouring soybeans through its tailgate onto the intake pit grate; concrete base with ramp, hydraulic unit, operator booth, outgoing conveyor and a 10.6 m steel roof",
+   "file": "models/truck_tipper_grain_intake.glb",
+   "preview": "previews/truck_tipper_grain_intake.png",
+   "triangles": 4544,
+   "size_kb": 603.5,
+   "bounding_box_m": {
+    "width": 16.778,
+    "height": 11.983,
+    "depth": 25
+   },
+   "name_pt": "Tombador de caminhão na moega",
+   "section_pt": "Grãos",
+   "description_pt": "Plataforma basculante de 12,8 m erguida por dois pistões telescópicos, com um caminhão graneleiro inclinado despejando soja pela tampa traseira na grelha da moega; base de concreto com rampa, unidade hidráulica, guarita do operador, correia de saída e cobertura metálica de 10,6 m"
+  },
+  {
+   "id": "soybean_field_plot",
+   "name": "Soybean field plot",
+   "section": "Grain and soybean",
+   "description": "20 × 20 m piece of crop field on red soil with no-till straw, 40 soybean rows 0.5 m apart and 0.6 m tall, and the dirt farm track with tire ruts and grass along the edge",
+   "file": "models/soybean_field_plot.glb",
+   "preview": "previews/soybean_field_plot.png",
+   "triangles": 5842,
+   "size_kb": 758,
+   "bounding_box_m": {
+    "width": 23.285,
+    "height": 0.87,
+    "depth": 23.2
+   },
+   "name_pt": "Talhão de soja",
+   "section_pt": "Grãos",
+   "description_pt": "Pedaço de lavoura de 20 × 20 m em terra roxa com palhada de plantio direto, 40 linhas de soja a 0,5 m com 0,6 m de altura e o carreador batido com marcas de pneu e capim na beira"
+  },
+  {
+   "id": "corn_field_plot",
+   "name": "Corn field plot",
+   "section": "Grain and soybean",
+   "description": "16 × 16 m piece of crop field with 18 corn rows 0.9 m apart and 2.4 m tall, tassels on top, whole plants with ears and leaves at the edge, straw and the dirt farm track",
+   "file": "models/corn_field_plot.glb",
+   "preview": "previews/corn_field_plot.png",
+   "triangles": 5960,
+   "size_kb": 773.2,
+   "bounding_box_m": {
+    "width": 19.632,
+    "height": 3.066,
+    "depth": 19.2
+   },
+   "name_pt": "Talhão de milho",
+   "section_pt": "Grãos",
+   "description_pt": "Pedaço de lavoura de 16 × 16 m com 18 linhas de milho a 0,9 m e 2,4 m de altura, pendões por cima, pés inteiros com espiga e folhas na beira, palhada e o carreador"
+  },
+  {
+   "id": "cotton_picker_round_module",
+   "name": "Cotton picker with round module builder",
+   "section": "Cotton",
+   "description": "Generic cotton picker with six row units at the front, air ducts up to the accumulator basket, cab, 1.9 m dual front wheels, the round module chamber at the back and a wrapped module on the handler (12 m)",
+   "file": "models/cotton_picker_round_module.glb",
+   "preview": "previews/cotton_picker_round_module.png",
+   "triangles": 4422,
+   "size_kb": 585.7,
+   "bounding_box_m": {
+    "width": 6,
+    "height": 5.332,
+    "depth": 12.42
+   },
+   "name_pt": "Colhedora de algodão de módulo redondo",
+   "section_pt": "Algodão",
+   "description_pt": "Colhedora de algodão genérica com seis unidades de colheita na frente, dutos de ar até o cesto acumulador, cabine, rodas duplas de 1,9 m, câmara do módulo redondo atrás e um módulo embrulhado no berço de descarga (12 m)"
+  },
+  {
+   "id": "cotton_round_modules",
+   "name": "Cotton modules",
+   "section": "Cotton",
+   "description": "Five round cotton modules (2.3 m) wrapped in plain plastic, four in a row and one set apart, and an 11 m rectangular module of pressed seed cotton under a tarp tied with ropes and sandbags",
+   "file": "models/cotton_round_modules.glb",
+   "preview": "previews/cotton_round_modules.png",
+   "triangles": 3516,
+   "size_kb": 458.2,
+   "bounding_box_m": {
+    "width": 12.04,
+    "height": 2.82,
+    "depth": 9.607
+   },
+   "name_pt": "Módulos de algodão",
+   "section_pt": "Algodão",
+   "description_pt": "Cinco módulos redondos de algodão (2,3 m) embrulhados em plástico liso, quatro em fila e um largado de lado, e o fardão de 11 m de algodão prensado com a lona amarrada por cordas e sacos de areia"
+  },
+  {
+   "id": "cattle_corral",
+   "name": "Cattle corral",
+   "section": "Beef cattle",
+   "description": "16 × 12 m board corral with a divider, open gate, covered squeeze chute, loading ramp, salt trough and round water trough",
+   "file": "models/cattle_corral.glb",
+   "preview": "previews/cattle_corral.png",
+   "triangles": 1880,
+   "size_kb": 253.7,
+   "bounding_box_m": {
+    "width": 20.887,
+    "height": 3.56,
+    "depth": 14.787
+   },
+   "name_pt": "Curral",
+   "section_pt": "Pecuária",
+   "description_pt": "Curral de tábuas de 16 × 12 m com divisão, porteira aberta, brete com tronco coberto, embarcadouro, cocho de sal e bebedouro"
+  },
+  {
+   "id": "cattle_truck",
+   "name": "Cattle truck",
+   "section": "Beef cattle",
+   "description": "Truck with a slatted board body and rear doors",
+   "file": "models/cattle_truck.glb",
+   "preview": "previews/cattle_truck.png",
+   "triangles": 4056,
+   "size_kb": 537.8,
+   "bounding_box_m": {
+    "width": 2.98,
+    "height": 4.137,
+    "depth": 13.75
+   },
+   "name_pt": "Caminhão boiadeiro",
+   "section_pt": "Pecuária",
+   "description_pt": "Caminhão de carroceria de grades de tábuas com as portas de trás"
+  },
+  {
+   "id": "salt_trough",
+   "name": "Salt trough",
+   "section": "Beef cattle",
+   "description": "Covered wooden trough for cattle salt",
+   "file": "models/salt_trough.glb",
+   "preview": "previews/salt_trough.png",
+   "triangles": 116,
+   "size_kb": 21,
+   "bounding_box_m": {
+    "width": 3.4,
+    "height": 1.976,
+    "depth": 1.596
+   },
+   "name_pt": "Cocho de sal",
+   "section_pt": "Pecuária",
+   "description_pt": "Cocho de madeira coberto para o sal do gado"
+  },
+  {
+   "id": "farm_gate",
+   "name": "Farm gate",
+   "section": "Beef cattle",
+   "description": "Five-board gate with the Z brace, swung open, posts and the start of the wire fences",
+   "file": "models/farm_gate.glb",
+   "preview": "previews/farm_gate.png",
+   "triangles": 236,
+   "size_kb": 34.8,
+   "bounding_box_m": {
+    "width": 5.6,
+    "height": 2.15,
+    "depth": 4.086
+   },
+   "name_pt": "Porteira de fazenda",
+   "section_pt": "Pecuária",
+   "description_pt": "Porteira de cinco tábuas com o Z, aberta para fora, mourões e o começo das cercas de arame"
+  },
+  {
+   "id": "cattle_scale",
+   "name": "Cattle scale",
+   "section": "Beef cattle",
+   "description": "Tube cage on a weighing platform, guillotine gates at both ends, sheet roof, the scale keeper's booth with a blank dial and the start of the alleys",
+   "file": "models/cattle_scale.glb",
+   "preview": "previews/cattle_scale.png",
+   "triangles": 1132,
+   "size_kb": 156.4,
+   "bounding_box_m": {
+    "width": 5.227,
+    "height": 3.814,
+    "depth": 8.58
+   },
+   "name_pt": "Balança de gado",
+   "section_pt": "Pecuária",
+   "description_pt": "Gaiola de tubos sobre a plataforma, porteiras de guilhotina nas duas pontas, cobertura de chapa, casinha do balanceiro com o mostrador e o começo dos corredores"
+  },
+  {
+   "id": "bunker_silo",
+   "name": "Bunker silo",
+   "section": "Beef cattle",
+   "description": "Sloped concrete walls with buttresses, silage covered with a tarp held down by old tires, open front showing the cut face",
+   "file": "models/bunker_silo.glb",
+   "preview": "previews/bunker_silo.png",
+   "triangles": 1856,
+   "size_kb": 245.9,
+   "bounding_box_m": {
+    "width": 8.6,
+    "height": 3.05,
+    "depth": 19
+   },
+   "name_pt": "Silo trincheira",
+   "section_pt": "Pecuária",
+   "description_pt": "Paredes de concreto inclinadas com contrafortes, a silagem coberta de lona branca com pneus velhos por cima e a frente cortada"
+  },
+  {
+   "id": "hay_bales",
+   "name": "Hay bales",
+   "section": "Beef cattle",
+   "description": "Pyramid of round hay bales, a stack of small square bales with their twine and two wrapped silage bales",
+   "file": "models/hay_bales.glb",
+   "preview": "previews/hay_bales.png",
+   "triangles": 3312,
+   "size_kb": 439.4,
+   "bounding_box_m": {
+    "width": 7.97,
+    "height": 4.138,
+    "depth": 4.54
+   },
+   "name_pt": "Fardos de feno",
+   "section_pt": "Pecuária",
+   "description_pt": "Pirâmide de rolos de feno, fardinhos quadrados empilhados com os barbantes e dois rolos de silagem embrulhados"
+  },
+  {
+   "id": "cattle_grid",
+   "name": "Cattle grid",
+   "section": "Beef cattle",
+   "description": "Pit with rails laid across, concrete beams and white wing posts",
+   "file": "models/cattle_grid.glb",
+   "preview": "previews/cattle_grid.png",
+   "triangles": 420,
+   "size_kb": 57.7,
+   "bounding_box_m": {
+    "width": 5.35,
+    "height": 1.45,
+    "depth": 2.95
+   },
+   "name_pt": "Mata-burro",
+   "section_pt": "Pecuária",
+   "description_pt": "Fosso com trilhos atravessados, vigas de concreto e as alas brancas"
+  },
+  {
+   "id": "nelore_cattle_herd",
+   "name": "Nelore cattle herd",
+   "section": "Beef cattle",
+   "description": "Nelore cattle, the white zebu with hump, dewlap and droopy ears: a bull with a tall hump and grey forequarters, three cows (one grazing) and a cream calf, with grass tufts (~7 × 6 m)",
+   "file": "models/nelore_cattle_herd.glb",
+   "preview": "previews/nelore_cattle_herd.png",
+   "triangles": 2014,
+   "size_kb": 261.2,
+   "bounding_box_m": {
+    "width": 6.596,
+    "height": 1.814,
+    "depth": 6.291
+   },
+   "name_pt": "Rebanho de gado nelore",
+   "section_pt": "Pecuária",
+   "description_pt": "Gado nelore, os zebuínos brancos com cupim, barbela e orelhas caídas: um touro de cupim alto e frente cinza, três vacas (uma pastando) e um bezerro creme, com tufos de capim (~7 × 6 m)"
+  },
+  {
+   "id": "cattle_feedlot",
+   "name": "Cattle feedlot",
+   "section": "Beef cattle",
+   "description": "26 × 16 m feedlot: two dirt-floor pens with pipe fences, a long covered concrete feed bunk with the neck rail and feed, concrete apron, feed alley, a water trough on the divider, a shade cloth in each pen and nine Nelore steers",
+   "file": "models/cattle_feedlot.glb",
+   "preview": "previews/cattle_feedlot.png",
+   "triangles": 5862,
+   "size_kb": 764.5,
+   "bounding_box_m": {
+    "width": 26,
+    "height": 3.715,
+    "depth": 16.174
+   },
+   "name_pt": "Confinamento de gado",
+   "section_pt": "Pecuária",
+   "description_pt": "Confinamento de 26 × 16 m: duas baias de chão de terra com cerca de tubos, cocho de concreto comprido coberto com o canzil e o trato, pavimento de concreto, corredor de trato, bebedouro na divisa, sombrite em cada baia e nove bois nelore"
+  },
+  {
+   "id": "horses_at_hitching_rail",
+   "name": "Horses at a hitching rail",
+   "section": "Beef cattle",
+   "description": "Two horses tied by the halter to a wooden hitching rail: a dun with black mane and lower legs wearing a plain leather saddle and a bare grey, plus a board trough with corn (~6 × 5 m)",
+   "file": "models/horses_at_hitching_rail.glb",
+   "preview": "previews/horses_at_hitching_rail.png",
+   "triangles": 1326,
+   "size_kb": 178.8,
+   "bounding_box_m": {
+    "width": 6.231,
+    "height": 1.955,
+    "depth": 4.836
+   },
+   "name_pt": "Cavalos no palanque",
+   "section_pt": "Pecuária",
+   "description_pt": "Dois cavalos amarrados pelo cabresto no palanque de madeira: um baio de crina e canelas pretas com arreio simples de couro e um tordilho em pelo, mais o cocho de tábuas com milho (~6 × 5 m)"
+  },
+  {
+   "id": "windmill_water_pump",
+   "name": "Windmill water pump",
+   "section": "Beef cattle",
+   "description": "11 m farm windmill: galvanized lattice tower with a ladder, 3.2 m wheel with 18 blades, tail vane, pump rod and pump at the base, a round concrete water reservoir and a cattle water trough with a Nelore cow drinking",
+   "file": "models/windmill_water_pump.glb",
+   "preview": "previews/windmill_water_pump.png",
+   "triangles": 2160,
+   "size_kb": 290,
+   "bounding_box_m": {
+    "width": 12.573,
+    "height": 10.795,
+    "depth": 6.725
+   },
+   "name_pt": "Cata-vento de bombeamento",
+   "section_pt": "Pecuária",
+   "description_pt": "Cata-vento de 11 m: torre treliçada galvanizada com escada, roda de 18 pás de 3,2 m, leme, haste e bomba na base, reservatório redondo de concreto com a água e o bebedouro do gado com uma vaca nelore bebendo"
+  },
+  {
+   "id": "poultry_house_broiler_barn",
+   "name": "Poultry house (broiler barn)",
+   "section": "Dairy, poultry and fish",
+   "description": "60 × 12 m broiler house: low wall, pillars, plain yellow side curtains, fiber cement gable roof, seven exhaust fans at one end, evaporative cooling pads at the other, two feed bins with their augers and a fiberglass water tank on a tower",
+   "file": "models/poultry_house_broiler_barn.glb",
+   "preview": "previews/poultry_house_broiler_barn.png",
+   "triangles": 5188,
+   "size_kb": 680.4,
+   "bounding_box_m": {
+    "width": 61.21,
+    "height": 5.98,
+    "depth": 17.391
+   },
+   "name_pt": "Aviário de frango de corte",
+   "section_pt": "Leite, aves e peixes",
+   "description_pt": "Galpão de frango de corte de 60 × 12 m: mureta, pilares, cortinas laterais amarelas lisas, telhado de duas águas de fibrocimento, sete exaustores numa ponta, placas evaporativas na outra, dois silos de ração com as roscas e a caixa d'água de fibra na torre"
+  },
+  {
+   "id": "dairy_milking_parlor",
+   "name": "Herringbone milking parlor",
+   "section": "Dairy, poultry and fish",
+   "description": "Herringbone milking parlor under a 12 × 9 m open roof: concrete platforms with ramps on both sides of the pit, stainless rails and milk line, seven Holstein cows with milking units, a masonry milk room and the stainless bulk milk cooling tank with its condensing unit",
+   "file": "models/dairy_milking_parlor.glb",
+   "preview": "previews/dairy_milking_parlor.png",
+   "triangles": 5690,
+   "size_kb": 741.7,
+   "bounding_box_m": {
+    "width": 18.023,
+    "height": 5.284,
+    "depth": 10.46
+   },
+   "name_pt": "Sala de ordenha espinha de peixe",
+   "section_pt": "Leite, aves e peixes",
+   "description_pt": "Ordenha espinha de peixe sob telhado aberto de 12 × 9 m: plataformas de concreto com rampas dos dois lados do fosso, grades e linha de leite de inox, sete vacas holandesas com as teteiras, sala de leite de alvenaria e o tanque resfriador de inox com a unidade de frio"
+  },
+  {
+   "id": "fish_farm_pond",
+   "name": "Fish farm pond",
+   "section": "Dairy, poultry and fish",
+   "description": "Dug fish pond with an 18 × 11 m water surface and grassy earth dikes (32 × 20 m overall), cattails in the corners, two floating paddlewheel aerators with foam, a wooden pier, a floating feeding ring, power poles and the small feed shed with sacks",
+   "file": "models/fish_farm_pond.glb",
+   "preview": "previews/fish_farm_pond.png",
+   "triangles": 3164,
+   "size_kb": 419.5,
+   "bounding_box_m": {
+    "width": 31.55,
+    "height": 3.2,
+    "depth": 20.4
+   },
+   "name_pt": "Viveiro de piscicultura",
+   "section_pt": "Leite, aves e peixes",
+   "description_pt": "Viveiro escavado de 18 × 11 m de lâmina d'água com diques de terra gramados (32 × 20 m no total), taboas nos cantos, dois aeradores de pás flutuantes com a espuma, trapiche de madeira, comedouro flutuante, postes de energia e o galpãozinho de ração com os sacos"
+  },
+  {
+   "id": "chicken_coop",
+   "name": "Chicken coop",
+   "section": "Smallholding",
+   "description": "Board coop on legs with a lean-to roof, slatted ramp, nest boxes on the side, wire-mesh run with a small gate, feeder, waterer and seven chickens",
+   "file": "models/chicken_coop.glb",
+   "preview": "previews/chicken_coop.png",
+   "triangles": 1650,
+   "size_kb": 220.8,
+   "bounding_box_m": {
+    "width": 4.03,
+    "height": 2.973,
+    "depth": 7.149
+   },
+   "name_pt": "Galinheiro",
+   "section_pt": "Sítio",
+   "description_pt": "Galinheiro de tábuas sobre pés, telhado de uma água, rampa de ripas, ninhos do lado, cercado de tela com o portãozinho, comedouro, bebedouro e sete galinhas"
+  },
+  {
+   "id": "pigsty",
+   "name": "Pigsty",
+   "section": "Smallholding",
+   "description": "Three pens with plastered low walls, lean-to roof over the back, concrete troughs, board gates and the pigs, including a sow with three piglets",
+   "file": "models/pigsty.glb",
+   "preview": "previews/pigsty.png",
+   "triangles": 3174,
+   "size_kb": 420.8,
+   "bounding_box_m": {
+    "width": 8.9,
+    "height": 2.583,
+    "depth": 5.737
+   },
+   "name_pt": "Chiqueiro",
+   "section_pt": "Sítio",
+   "description_pt": "Três baias de muretas rebocadas, telhado de uma água no fundo, cochos de cimento, portinholas de tábuas e os porcos, com uma porca e três leitões"
+  },
+  {
+   "id": "monjolo_water_pounder",
+   "name": "Monjolo (water-powered pounder)",
+   "section": "Smallholding",
+   "description": "Long beam pivoting between two posts, the trough at the back that fills from the water chute, the pestle in the mortar and a small thatched shelter",
+   "file": "models/monjolo_water_pounder.glb",
+   "preview": "previews/monjolo_water_pounder.png",
+   "triangles": 480,
+   "size_kb": 73.8,
+   "bounding_box_m": {
+    "width": 2.522,
+    "height": 3.508,
+    "depth": 10.17
+   },
+   "name_pt": "Monjolo",
+   "section_pt": "Sítio",
+   "description_pt": "Haste comprida no eixo entre dois esteios, o cocho que enche com a água da bica, a mão de pilão no pilão e o ranchinho de palha"
+  },
+  {
+   "id": "water_wheel_mill",
+   "name": "Water wheel",
+   "section": "Smallholding",
+   "description": "5.6 m wooden overshot wheel with buckets, the elevated chute on trestles, a stone channel and the small cornmeal mill house",
+   "file": "models/water_wheel_mill.glb",
+   "preview": "previews/water_wheel_mill.png",
+   "triangles": 1662,
+   "size_kb": 226.8,
+   "bounding_box_m": {
+    "width": 6.146,
+    "height": 6.505,
+    "depth": 11
+   },
+   "name_pt": "Roda d'água",
+   "section_pt": "Sítio",
+   "description_pt": "Roda de madeira de 5,6 m com as caçambas, a bica por cima em cavaletes, o canal de pedra e a casinha do moinho de fubá"
+  },
+  {
+   "id": "cassava_flour_house",
+   "name": "Cassava flour house",
+   "section": "Smallholding",
+   "description": "Open thatched shed with a brick oven and wide roasting pan, grating wheel with the grater, screw press, piled cassava roots and flour sacks",
+   "file": "models/cassava_flour_house.glb",
+   "preview": "previews/cassava_flour_house.png",
+   "triangles": 1496,
+   "size_kb": 210.2,
+   "bounding_box_m": {
+    "width": 9.6,
+    "height": 4.621,
+    "depth": 10
+   },
+   "name_pt": "Casa de farinha",
+   "section_pt": "Sítio",
+   "description_pt": "Barracão aberto de palha com o forno de tijolo e o tacho, roda de ralar com o caititu, prensa de fuso, mandioca amontoada e sacos de farinha"
+  },
+  {
+   "id": "ox_cart",
+   "name": "Ox cart",
+   "section": "Smallholding",
+   "description": "Solid wooden wheels with crescent cutouts, board deck with side stakes, a load of firewood, the pole resting on a forked stick and the yoke at its tip",
+   "file": "models/ox_cart.glb",
+   "preview": "previews/ox_cart.png",
+   "triangles": 996,
+   "size_kb": 134.8,
+   "bounding_box_m": {
+    "width": 2.02,
+    "height": 1.885,
+    "depth": 7.24
+   },
+   "name_pt": "Carro de boi",
+   "section_pt": "Sítio",
+   "description_pt": "Rodas maciças com as cambotas, mesa de tábuas com os fueiros, carga de lenha, cabeçalho apoiado na forquilha e a canga deitada na ponta"
+  },
+  {
+   "id": "apiary_beehives",
+   "name": "Apiary with beehives",
+   "section": "Smallholding",
+   "description": "Apiary with six standard beehives in a row on stands (brood box, honey supers with hand holds, metal lid and a brick), a smoker, stacked empty supers, a wire fence with a small gate, flowering shrubs and grass (~11 × 6 m)",
+   "file": "models/apiary_beehives.glb",
+   "preview": "previews/apiary_beehives.png",
+   "triangles": 3784,
+   "size_kb": 495.9,
+   "bounding_box_m": {
+    "width": 11.36,
+    "height": 1.35,
+    "depth": 6.033
+   },
+   "name_pt": "Apiário",
+   "section_pt": "Sítio",
+   "description_pt": "Apiário com seis colmeias padrão em fileira sobre cavaletes (ninho, melgueiras com as alças, tampa de chapa e tijolo), fumegador, melgueiras vazias empilhadas, cerca de arame com a porteirinha, moitas floridas e capim (~11 × 6 m)"
+  },
+  {
+   "id": "coffee_drying_yard",
+   "name": "Coffee drying yard",
+   "section": "Coffee",
+   "description": "Concrete yard with coffee drying in strips and windrows, a folded black tarp and a wooden rake",
+   "file": "models/coffee_drying_yard.glb",
+   "preview": "previews/coffee_drying_yard.png",
+   "triangles": 688,
+   "size_kb": 99.4,
+   "bounding_box_m": {
+    "width": 22,
+    "height": 3.525,
+    "depth": 14
+   },
+   "name_pt": "Terreiro de café",
+   "section_pt": "Café",
+   "description_pt": "Terreiro de cimento com o café secando em faixas e leiras, lona preta dobrada e rodo de madeira"
+  },
+  {
+   "id": "empty_drying_yard",
+   "name": "Empty drying yard",
+   "section": "Coffee",
+   "description": "The same yard without coffee (rainy season): concrete, rake and folded tarp",
+   "file": "models/empty_drying_yard.glb",
+   "preview": "previews/empty_drying_yard.png",
+   "triangles": 532,
+   "size_kb": 76.6,
+   "bounding_box_m": {
+    "width": 22,
+    "height": 3.525,
+    "depth": 14
+   },
+   "name_pt": "Terreiro vazio",
+   "section_pt": "Café",
+   "description_pt": "O mesmo terreiro sem café (época das águas): o cimento, o rodo e a lona dobrada"
+  },
+  {
+   "id": "coffee_dryer",
+   "name": "Coffee dryer",
+   "section": "Coffee",
+   "description": "Rotary sheet-metal drum on a stand under a gable shed, brick furnace with chimney, loading hopper and coffee sacks",
+   "file": "models/coffee_dryer.glb",
+   "preview": "previews/coffee_dryer.png",
+   "triangles": 1036,
+   "size_kb": 145,
+   "bounding_box_m": {
+    "width": 9,
+    "height": 5.5,
+    "depth": 7.068
+   },
+   "name_pt": "Secador de café",
+   "section_pt": "Café",
+   "description_pt": "Secador rotativo de chapa no cavalete sob telheiro de duas águas, fornalha de tijolo com chaminé, moega de carga e sacos de café"
+  },
+  {
+   "id": "coffee_storehouse",
+   "name": "Coffee storehouse",
+   "section": "Coffee",
+   "description": "Two-storey coffee storehouse: stone basement, board upper floor, outside stairs and stacked sacks",
+   "file": "models/coffee_storehouse.glb",
+   "preview": "previews/coffee_storehouse.png",
+   "triangles": 1548,
+   "size_kb": 212.3,
+   "bounding_box_m": {
+    "width": 9.8,
+    "height": 9.622,
+    "depth": 10.306
+   },
+   "name_pt": "Tulha",
+   "section_pt": "Café",
+   "description_pt": "Tulha de café com porão de pedra, andar de tábuas, escada de fora e sacos empilhados"
+  },
+  {
+   "id": "coffee_harvester_straddle",
+   "name": "Straddle coffee harvester",
+   "section": "Coffee",
+   "description": "Self-propelled coffee harvester that straddles the row: 4 m high inverted-U frame on four wheels, cab up top on the left, two vibrating rod drums inside the tunnel, catching scales at the bottom, cleaning fan and the elevator with the unloading spout out to the right",
+   "file": "models/coffee_harvester_straddle.glb",
+   "preview": "previews/coffee_harvester_straddle.png",
+   "triangles": 3254,
+   "size_kb": 431.7,
+   "bounding_box_m": {
+    "width": 5.61,
+    "height": 5.656,
+    "depth": 4.597
+   },
+   "name_pt": "Colhedora de café automotriz",
+   "section_pt": "Café",
+   "description_pt": "Colhedora de café que passa por cima da linha: pórtico em U invertido de 4 m de altura sobre quatro rodas, cabine no alto à esquerda, dois cilindros de varetas vibratórias dentro do túnel, escamas recolhedoras embaixo, ventilador de limpeza e o elevador com a bica de descarga saindo para a direita"
+  },
+  {
+   "id": "coffee_plantation_rows",
+   "name": "Coffee plantation rows",
+   "section": "Coffee",
+   "description": "20 × 20 m coffee field on red soil: six rows of 2 to 2.5 m coffee shrubs with red and yellow cherries showing, 3.5 m dirt alleys, a farm track at the front with tire ruts and a harvest tarp spread under the shrubs with fallen cherries, a sieve and a sack",
+   "file": "models/coffee_plantation_rows.glb",
+   "preview": "previews/coffee_plantation_rows.png",
+   "triangles": 5660,
+   "size_kb": 737.3,
+   "bounding_box_m": {
+    "width": 20,
+    "height": 2.402,
+    "depth": 20.25
+   },
+   "name_pt": "Cafezal em linhas",
+   "section_pt": "Café",
+   "description_pt": "Talhão de café de 20 × 20 m em terra roxa: seis linhas de cafeeiros de 2 a 2,5 m com as cerejas vermelhas e amarelas aparecendo, ruas de terra de 3,5 m, carreador na frente com os sulcos dos pneus e um pano de derriça estendido com café caído, peneira e saco"
+  },
+  {
+   "id": "orange_orchard_harvest",
+   "name": "Orange orchard at harvest",
+   "section": "Fruit and cocoa",
+   "description": "21 × 20 m orchard with three rows of round dark green orange trees full of fruit, grass alleys and bare soil under the canopies, three raffia bulk bags in the alley (two full, one half full), a picking ladder leaning into a tree and the picker's bag",
+   "file": "models/orange_orchard_harvest.glb",
+   "preview": "previews/orange_orchard_harvest.png",
+   "triangles": 4994,
+   "size_kb": 650.8,
+   "bounding_box_m": {
+    "width": 21,
+    "height": 4.333,
+    "depth": 23
+   },
+   "name_pt": "Pomar de laranja na colheita",
+   "section_pt": "Frutas e cacau",
+   "description_pt": "Pomar de 21 × 20 m com três linhas de laranjeiras de copa redonda verde-escura cheias de laranjas, rua de grama e terra debaixo das copas, três big bags de ráfia na rua (dois cheios e um pela metade), escada de colheita encostada numa árvore e a sacola do colhedor"
+  },
+  {
+   "id": "cocoa_drying_barge",
+   "name": "Cocoa drying barge",
+   "section": "Fruit and cocoa",
+   "description": "Cocoa drying platform from southern Bahia: masonry storeroom below, 6 × 10 m plank deck 2.4 m off the ground with cocoa beans drying in the sun and raked ridges, rails running on into trestles at the back and the sliding zinc roof, half open; three cocoa trees with the pods growing on the trunk",
+   "file": "models/cocoa_drying_barge.glb",
+   "preview": "previews/cocoa_drying_barge.png",
+   "triangles": 3098,
+   "size_kb": 411,
+   "bounding_box_m": {
+    "width": 13.598,
+    "height": 4.955,
+    "depth": 19.992
+   },
+   "name_pt": "Barcaça de cacau",
+   "section_pt": "Frutas e cacau",
+   "description_pt": "Barcaça de secar cacau do sul da Bahia: depósito de alvenaria embaixo, plataforma de tábuas de 6 × 10 m a 2,4 m do chão com as amêndoas secando ao sol e as leiras do rodo, trilhos que continuam em cavaletes atrás e o telhado de zinco de correr, meio aberto; três cacaueiros com os frutos presos no tronco"
+  },
+  {
+   "id": "eucalyptus_seedling_plot",
+   "name": "Seedling plot",
+   "section": "Forestry",
+   "description": "Prepared soil with rows of freshly planted eucalyptus seedlings on the contour",
+   "file": "models/eucalyptus_seedling_plot.glb",
+   "preview": "previews/eucalyptus_seedling_plot.png",
+   "triangles": 880,
+   "size_kb": 118.4,
+   "bounding_box_m": {
+    "width": 24,
+    "height": 1.06,
+    "depth": 18
+   },
+   "name_pt": "Talhão de mudas",
+   "section_pt": "Florestas",
+   "description_pt": "Solo preparado com as linhas de mudas de eucalipto recém-plantadas em nível"
+  },
+  {
+   "id": "eucalyptus_plantation",
+   "name": "Eucalyptus plantation",
+   "section": "Forestry",
+   "description": "20 × 20 m planted eucalyptus stand: seven rows of ten trees (3 × 2 m spacing), 17 to 20 m tall, straight pale trunks with old bark at the base, tall narrow grey-green crowns and leaf litter on the ground",
+   "file": "models/eucalyptus_plantation.glb",
+   "preview": "previews/eucalyptus_plantation.png",
+   "triangles": 5752,
+   "size_kb": 746.5,
+   "bounding_box_m": {
+    "width": 20.652,
+    "height": 20.016,
+    "depth": 20.613
+   },
+   "name_pt": "Talhão de eucalipto",
+   "section_pt": "Florestas",
+   "description_pt": "Talhão de eucalipto plantado de 20 × 20 m: sete linhas de dez árvores (espaçamento 3 × 2 m) de 17 a 20 m, troncos retos e claros com a casca velha na base, copas altas e estreitas verde-acinzentadas, serrapilheira no chão"
+  },
+  {
+   "id": "forestry_harvester",
+   "name": "Forestry harvester",
+   "section": "Forestry",
+   "description": "Tracked harvester: swing platform with engine and counterweight, cab with guard grilles on the front and side, boom and stick with hydraulic cylinders and the harvester head (feed rollers, delimbing knives and saw bar) holding a 5 m eucalyptus log",
+   "file": "models/forestry_harvester.glb",
+   "preview": "previews/forestry_harvester.png",
+   "triangles": 1972,
+   "size_kb": 269.2,
+   "bounding_box_m": {
+    "width": 6.685,
+    "height": 5.329,
+    "depth": 10.06
+   },
+   "name_pt": "Harvester florestal",
+   "section_pt": "Florestas",
+   "description_pt": "Harvester de esteiras: plataforma giratória com motor e contrapeso, cabine com grade de proteção na frente e no lado, lança e braço com os cilindros hidráulicos e o cabeçote (rolos de tração, facas de desgalhar e sabre) segurando uma tora de eucalipto de 5 m"
+  },
+  {
+   "id": "forwarder_with_logs",
+   "name": "Forwarder with logs",
+   "section": "Forestry",
+   "description": "Articulated 8-wheel forwarder on bogies: engine and cab at the front, rear frame with stakes and the headboard, a load of 27 five-metre eucalyptus logs and the folded crane with the grapple resting on the load",
+   "file": "models/forwarder_with_logs.glb",
+   "preview": "previews/forwarder_with_logs.png",
+   "triangles": 5776,
+   "size_kb": 759.6,
+   "bounding_box_m": {
+    "width": 3.1,
+    "height": 5.092,
+    "depth": 10.72
+   },
+   "name_pt": "Forwarder com toras",
+   "section_pt": "Florestas",
+   "description_pt": "Forwarder articulado de 8 rodas em boggies: motor e cabine na frente, chassi de trás com fueiros e a grade de proteção, carga de 27 toras de eucalipto de 5 m e a grua dobrada com a garra pousada na carga"
+  },
+  {
+   "id": "charcoal_kilns",
+   "name": "Charcoal kilns",
+   "section": "Forestry",
+   "description": "Battery of five brick beehive charcoal kilns (3.2 m domes) on sooty ground: arched doors open or sealed with clay, draught holes around the base, light smoke from the two kilns that are burning, a stack of eucalyptus firewood between posts and a charcoal heap with raffia sacks",
+   "file": "models/charcoal_kilns.glb",
+   "preview": "previews/charcoal_kilns.png",
+   "triangles": 4726,
+   "size_kb": 620.2,
+   "bounding_box_m": {
+    "width": 18.6,
+    "height": 3.621,
+    "depth": 8.6
+   },
+   "name_pt": "Fornos de carvão rabo-quente",
+   "section_pt": "Florestas",
+   "description_pt": "Bateria de cinco fornos rabo-quente de tijolo (cúpulas de 3,2 m) sobre o terreiro de fuligem: bocas em arco abertas ou barreadas, furos de tiragem na base, fumaça leve de dois fornos queimando, pilha de lenha de eucalipto entre mourões e o monte de carvão com os sacos de ráfia"
+  },
+  {
+   "id": "seedling_nursery",
+   "name": "Seedling nursery",
+   "section": "Seedlings and greenhouse",
+   "description": "Shade-cloth nursery on a wooden frame, raised beds of seedling tubes and a fiberglass water tank on a tower",
+   "file": "models/seedling_nursery.glb",
+   "preview": "previews/seedling_nursery.png",
+   "triangles": 3428,
+   "size_kb": 449.6,
+   "bounding_box_m": {
+    "width": 22.52,
+    "height": 5.45,
+    "depth": 9.9
+   },
+   "name_pt": "Viveiro de mudas",
+   "section_pt": "Mudas e estufa",
+   "description_pt": "Viveiro de sombrite com estrutura de madeira, canteiros suspensos de tubetes com mudas e caixa d'água de fibra na torre"
+  },
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse",
+   "section": "Seedlings and greenhouse",
+   "description": "8 × 18 m arched greenhouse: galvanized tubes, plastic film on the roof and ends, rolled-up side curtains and three vegetable beds inside",
+   "file": "models/greenhouse.glb",
+   "preview": "previews/greenhouse.png",
+   "triangles": 3548,
+   "size_kb": 464.2,
+   "bounding_box_m": {
+    "width": 8.34,
+    "height": 4.44,
+    "depth": 18.1
+   },
+   "name_pt": "Estufa agrícola",
+   "section_pt": "Mudas e estufa",
+   "description_pt": "Estufa em arco de 8 × 18 m: tubos galvanizados, filme plástico no teto e nas pontas, cortinas laterais enroladas e três canteiros de hortaliças"
+  },
+  {
+   "id": "tractor_with_planter",
+   "name": "Tractor with planter",
+   "section": "Machinery",
+   "description": "Wheeled tractor pulling the planter folded for transport (3.4 m)",
+   "file": "models/tractor_with_planter.glb",
+   "preview": "previews/tractor_with_planter.png",
+   "triangles": 2994,
+   "size_kb": 398.1,
+   "bounding_box_m": {
+    "width": 3.4,
+    "height": 2.9,
+    "depth": 8.68
+   },
+   "name_pt": "Trator com plantadeira",
+   "section_pt": "Máquinas",
+   "description_pt": "Trator de rodas puxando a plantadeira dobrada para o transporte (3,4 m)"
+  },
+  {
+   "id": "tractor_with_open_planter",
+   "name": "Tractor with open planter",
+   "section": "Machinery",
+   "description": "The same tractor with the planter unfolded: 9 rows over 9 m, fertilizer hopper and gauge wheels",
+   "file": "models/tractor_with_open_planter.glb",
+   "preview": "previews/tractor_with_open_planter.png",
+   "triangles": 3730,
+   "size_kb": 493,
+   "bounding_box_m": {
+    "width": 9,
+    "height": 2.9,
+    "depth": 8.68
+   },
+   "name_pt": "Trator com plantadeira aberta",
+   "section_pt": "Máquinas",
+   "description_pt": "O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 9 m, caixa de adubo e rodas de apoio"
+  },
+  {
+   "id": "tractor_with_disc_harrow",
+   "name": "Tractor with disc harrow",
+   "section": "Machinery",
+   "description": "Wheeled tractor pulling an offset disc harrow: V frame, two crossed gangs of ten discs and transport wheels",
+   "file": "models/tractor_with_disc_harrow.glb",
+   "preview": "previews/tractor_with_disc_harrow.png",
+   "triangles": 3332,
+   "size_kb": 441.7,
+   "bounding_box_m": {
+    "width": 3.76,
+    "height": 2.891,
+    "depth": 8.522
+   },
+   "name_pt": "Trator com grade aradora",
+   "section_pt": "Máquinas",
+   "description_pt": "Trator de rodas puxando a grade aradora em V: duas gangas de dez discos cruzadas e as rodas de transporte"
+  },
+  {
+   "id": "tractor_with_round_baler",
+   "name": "Tractor with round baler",
+   "section": "Machinery",
+   "description": "Tractor pulling a round baler (pickup at the front, rounded chamber) with a freshly dropped hay bale behind",
+   "file": "models/tractor_with_round_baler.glb",
+   "preview": "previews/tractor_with_round_baler.png",
+   "triangles": 2704,
+   "size_kb": 364.2,
+   "bounding_box_m": {
+    "width": 2.92,
+    "height": 2.9,
+    "depth": 10.65
+   },
+   "name_pt": "Trator com enfardadeira",
+   "section_pt": "Máquinas",
+   "description_pt": "Trator puxando a enfardadeira de rolos (recolhedor na frente, câmara arredondada) e um rolo de feno recém-largado atrás"
+  },
+  {
+   "id": "self_propelled_sprayer",
+   "name": "Self-propelled sprayer",
+   "section": "Machinery",
+   "description": "High-clearance sprayer with the cab at the front, white tank and the boom folded along the sides",
+   "file": "models/self_propelled_sprayer.glb",
+   "preview": "previews/self_propelled_sprayer.png",
+   "triangles": 1640,
+   "size_kb": 220,
+   "bounding_box_m": {
+    "width": 3.28,
+    "height": 4.047,
+    "depth": 6.1
+   },
+   "name_pt": "Pulverizador autopropelido",
+   "section_pt": "Máquinas",
+   "description_pt": "Pulverizador de rodas altas com cabine na frente, tanque branco e a barra dobrada nos lados"
+  },
+  {
+   "id": "sprayer_with_open_boom",
+   "name": "Sprayer with open boom",
+   "section": "Machinery",
+   "description": "The same sprayer with the truss boom open (30 m)",
+   "file": "models/sprayer_with_open_boom.glb",
+   "preview": "previews/sprayer_with_open_boom.png",
+   "triangles": 1764,
+   "size_kb": 236,
+   "bounding_box_m": {
+    "width": 30.002,
+    "height": 4.047,
+    "depth": 6
+   },
+   "name_pt": "Pulverizador com a barra aberta",
+   "section_pt": "Máquinas",
+   "description_pt": "O mesmo pulverizador com a barra treliçada aberta (30 m)"
+  },
+  {
+   "id": "center_pivot_irrigation",
+   "name": "Center pivot (one span)",
+   "section": "Irrigation and energy",
+   "description": "Pivot point tower, a 50 m span with truss and hanging sprinklers, a two-wheel drive tower and the 12 m overhang (the arm runs along +X)",
+   "file": "models/center_pivot_irrigation.glb",
+   "preview": "previews/center_pivot_irrigation.png",
+   "triangles": 692,
+   "size_kb": 94.1,
+   "bounding_box_m": {
+    "width": 63.545,
+    "height": 4.621,
+    "depth": 4.76
+   },
+   "name_pt": "Pivô central (um lance)",
+   "section_pt": "Irrigação e energia",
+   "description_pt": "Torre central, um lance de 50 m com a treliça e os aspersores pendurados, torre móvel de duas rodas e o balanço de 12 m (o braço corre em +X)"
+  },
+  {
+   "id": "rural_solar_power_plant",
+   "name": "Rural solar power plant",
+   "section": "Irrigation and energy",
+   "description": "Ground-mounted solar farm: three rows of 28 tilted modules on posts and rails, string inverters at the row ends, a concrete equipment cabin, a pole with the transformer and a chain-link fence with barbed wire and a double gate (25 × 20 m)",
+   "file": "models/rural_solar_power_plant.glb",
+   "preview": "previews/rural_solar_power_plant.png",
+   "triangles": 5176,
+   "size_kb": 679.2,
+   "bounding_box_m": {
+    "width": 25.557,
+    "height": 9,
+    "depth": 21.257
+   },
+   "name_pt": "Usina solar rural",
+   "section_pt": "Irrigação e energia",
+   "description_pt": "Usina solar em solo: três fileiras de 28 módulos inclinados sobre estacas e longarinas, inversores de string na ponta das fileiras, cabine de concreto, poste com transformador e a cerca de alambrado com arame farpado e portão duplo (25 × 20 m)"
+  },
+  {
+   "id": "biogas_digester",
+   "name": "Biogas digester",
+   "section": "Irrigation and energy",
+   "description": "Covered lagoon digester: grassy embankment, black liner anchored along the edge and the inflated biogas dome (14 × 8 m), inlet and outlet boxes, gas pipe with filter and blower, a lit flare and the block shelter with the gas generator set",
+   "file": "models/biogas_digester.glb",
+   "preview": "previews/biogas_digester.png",
+   "triangles": 2802,
+   "size_kb": 373.7,
+   "bounding_box_m": {
+    "width": 28.728,
+    "height": 6.6,
+    "depth": 15.3
+   },
+   "name_pt": "Biodigestor",
+   "section_pt": "Irrigação e energia",
+   "description_pt": "Biodigestor de lagoa coberta: talude gramado, lona preta ancorada na borda e o domo inflado de biogás (14 × 8 m), caixas de entrada e de saída, tubo de gás com filtro e soprador, queimador (flare) aceso e o abrigo de alvenaria com o motogerador"
+  },
+  {
+   "id": "hose_reel_irrigator",
+   "name": "Hose reel irrigator",
+   "section": "Irrigation and energy",
+   "description": "Two-wheel travelling hose reel with a 3.5 m spoked drum and the PE hose wound on it, hose guide, turbine drive, drawbar and the hydrant inlet; the hose laid out on the ground to the cart carrying the big sprinkler gun",
+   "file": "models/hose_reel_irrigator.glb",
+   "preview": "previews/hose_reel_irrigator.png",
+   "triangles": 3532,
+   "size_kb": 460.7,
+   "bounding_box_m": {
+    "width": 5.42,
+    "height": 4.2,
+    "depth": 16.285
+   },
+   "name_pt": "Carretel enrolador de irrigação",
+   "section_pt": "Irrigação e energia",
+   "description_pt": "Carretel autopropelido de duas rodas com o tambor de 3,5 m de flanges raiadas e a mangueira de PE enrolada, guia da mangueira, turbina e redução, cabeçalho e a entrada do hidrante; a mangueira estendida no chão até o carrinho com o canhão aspersor"
+  },
+  {
+   "id": "crop_duster_plane",
+   "name": "Crop duster plane",
+   "section": "Agricultural aviation",
+   "description": "Low-wing 13 m single-seat spray plane, hopper ahead of the cockpit, spray boom on the trailing edge, fixed landing gear and a two-blade propeller with yellow tips",
+   "file": "models/crop_duster_plane.glb",
+   "preview": "previews/crop_duster_plane.png",
+   "triangles": 772,
+   "size_kb": 101,
+   "bounding_box_m": {
+    "width": 13.26,
+    "height": 3.576,
+    "depth": 9.509
+   },
+   "name_pt": "Avião agrícola",
+   "section_pt": "Aviação agrícola",
+   "description_pt": "Avião de pulverização de asa baixa de 13 m, um assento, tanque na frente da cabine, barra de bicos no bordo de fuga, trem de pouso fixo e hélice de duas pás com as pontas amarelas"
+  },
+  {
+   "id": "spraying_drone",
+   "name": "Spraying drone",
+   "section": "Agricultural aviation",
+   "description": "Six-rotor drone with two-blade propellers, tank, spray bar and landing legs",
+   "file": "models/spraying_drone.glb",
+   "preview": "previews/spraying_drone.png",
+   "triangles": 844,
+   "size_kb": 110.3,
+   "bounding_box_m": {
+    "width": 2.653,
+    "height": 0.93,
+    "depth": 3.003
+   },
+   "name_pt": "Drone de pulverização",
+   "section_pt": "Aviação agrícola",
+   "description_pt": "Drone de seis rotores de duas pás com tanque, barra de bicos e pernas de pouso"
+  },
+  {
+   "id": "roadside_shop",
+   "name": "Roadside shop",
+   "section": "Farmstead and roadside",
+   "description": "Small shop with a covered porch, open counter, blank sign, cane juice press, cane bundle, bench and drums",
+   "file": "models/roadside_shop.glb",
+   "preview": "previews/roadside_shop.png",
+   "triangles": 1092,
+   "size_kb": 152.1,
+   "bounding_box_m": {
+    "width": 8.074,
+    "height": 6.554,
+    "depth": 9.141
+   },
+   "name_pt": "Venda de beira de estrada",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Venda com varanda coberta, balcão aberto, placa lisa, moenda de caldo de cana, feixe de cana, banco e tambores"
+  },
+  {
+   "id": "rural_chapel",
+   "name": "Chapel",
+   "section": "Farmstead and roadside",
+   "description": "Rural chapel with bell tower, arched door, cross and a wayside cross in the churchyard",
+   "file": "models/rural_chapel.glb",
+   "preview": "previews/rural_chapel.png",
+   "triangles": 1068,
+   "size_kb": 149,
+   "bounding_box_m": {
+    "width": 6.89,
+    "height": 13.05,
+    "depth": 12.173
+   },
+   "name_pt": "Capela",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Capela rural com torre do sino, porta em arco, cruz e o cruzeiro no adro"
+  },
+  {
+   "id": "rural_school",
+   "name": "Rural school",
+   "section": "Farmstead and roadside",
+   "description": "One-room school with porch, windows, flagpole and yard gate",
+   "file": "models/rural_school.glb",
+   "preview": "previews/rural_school.png",
+   "triangles": 1468,
+   "size_kb": 200.7,
+   "bounding_box_m": {
+    "width": 14.8,
+    "height": 9,
+    "depth": 13.255
+   },
+   "name_pt": "Escola rural",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Escola de uma sala com varanda, janelas, mastro e portão do pátio"
+  },
+  {
+   "id": "tire_repair_shop",
+   "name": "Tire repair shop",
+   "section": "Farmstead and roadside",
+   "description": "Open masonry shed with a sheet roof, tire stacks, compressor, drum and a painted tire sign",
+   "file": "models/tire_repair_shop.glb",
+   "preview": "previews/tire_repair_shop.png",
+   "triangles": 3900,
+   "size_kb": 513.1,
+   "bounding_box_m": {
+    "width": 8.254,
+    "height": 5.799,
+    "depth": 7.177
+   },
+   "name_pt": "Borracharia",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Galpão aberto de alvenaria com cobertura de chapa, pilhas de pneus, compressor, tambor e placa de pneu pintado"
+  },
+  {
+   "id": "farm_sign",
+   "name": "Farm sign",
+   "section": "Farmstead and roadside",
+   "description": "Blank farm entrance sign on two posts",
+   "file": "models/farm_sign.glb",
+   "preview": "previews/farm_sign.png",
+   "triangles": 104,
+   "size_kb": 17.6,
+   "bounding_box_m": {
+    "width": 3.8,
+    "height": 3.2,
+    "depth": 0.41
+   },
+   "name_pt": "Placa de fazenda",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Placa de entrada de fazenda em branco, sobre dois mourões"
+  },
+  {
+   "id": "farmhouse_with_veranda",
+   "name": "Farmhouse with veranda",
+   "section": "Farmstead and roadside",
+   "description": "Single-storey whitewashed 13 × 8.5 m house on a stone base, wraparound veranda with columns, low wall and red floor, hip roof of clay tiles, windows and doors with blue shutters, front steps, wood-stove chimney, hammock, bench, flower beds, two royal palms and a mango tree",
+   "file": "models/farmhouse_with_veranda.glb",
+   "preview": "previews/farmhouse_with_veranda.png",
+   "triangles": 5964,
+   "size_kb": 781.1,
+   "bounding_box_m": {
+    "width": 27.715,
+    "height": 11.302,
+    "depth": 21.936
+   },
+   "name_pt": "Sede de fazenda com varanda",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Casa térrea caiada de 13 × 8,5 m sobre embasamento de pedra, varanda alpendrada em volta com colunas, mureta e piso vermelho, telhado de telha de quatro águas, janelas e portas com folhas azuis, escadinha, chaminé do fogão a lenha, rede, banco, canteiros floridos, duas palmeiras-imperiais e uma mangueira"
+  },
+  {
+   "id": "machinery_shed_workshop",
+   "name": "Machinery shed with workshop",
+   "section": "Farmstead and roadside",
+   "description": "Open 14 × 12 m shed with steel columns, arched roof on curved trusses and a sheet-metal back wall; block workshop in the corner with a roll-up door, windows, workbench and tool board; inside, a tractor, drums, tires, fuel cans and a pallet of fertilizer",
+   "file": "models/machinery_shed_workshop.glb",
+   "preview": "previews/machinery_shed_workshop.png",
+   "triangles": 5996,
+   "size_kb": 793.2,
+   "bounding_box_m": {
+    "width": 15.2,
+    "height": 7.411,
+    "depth": 13.4
+   },
+   "name_pt": "Galpão de máquinas com oficina",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Galpão aberto de 14 × 12 m com pilares de aço, cobertura em arco sobre tesouras treliçadas e fundo de chapa; oficina de blocos no canto com porta de enrolar, janelas, bancada e painel de ferramentas; dentro, um trator, tambores, pneus, galões e um pallet de adubo"
+  },
+  {
+   "id": "farm_fuel_station",
+   "name": "Farm fuel station",
+   "section": "Farmstead and roadside",
+   "description": "Horizontal above-ground diesel tank (4.6 m) on concrete saddles inside a containment basin, with ladder, walkway, manhole and vent; pipe to the pump on its island with hose and nozzle, gable canopy, fire extinguishers and an oil drum",
+   "file": "models/farm_fuel_station.glb",
+   "preview": "previews/farm_fuel_station.png",
+   "triangles": 2626,
+   "size_kb": 346.4,
+   "bounding_box_m": {
+    "width": 10.049,
+    "height": 5.323,
+    "depth": 8.5
+   },
+   "name_pt": "Posto de combustível da fazenda",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Tanque aéreo horizontal de diesel (4,6 m) sobre berços de concreto dentro da bacia de contenção, com escada, passarela, boca de visita e respiro; tubo até a bomba na ilha com a mangueira e o bico, cobertura de duas águas, extintores e tambor de óleo"
+  },
+  {
+   "id": "rural_water_tower",
+   "name": "Rural water tower",
+   "section": "Farmstead and roadside",
+   "description": "Whitewashed cylindrical tank with a conical lid on a four-column concrete tower with tie beams (13 m), railing, caged ladder, supply and outlet pipes with a valve, a well with a centrifugal pump under a small roof and the control box on a pole",
+   "file": "models/rural_water_tower.glb",
+   "preview": "previews/rural_water_tower.png",
+   "triangles": 2254,
+   "size_kb": 296,
+   "bounding_box_m": {
+    "width": 8.47,
+    "height": 13.554,
+    "depth": 7.15
+   },
+   "name_pt": "Caixa d'água em torre de concreto",
+   "section_pt": "Sede e beira de estrada",
+   "description_pt": "Reservatório cilíndrico caiado com tampa cônica sobre torre de concreto de quatro pilares e cintas (13 m), guarda-corpo, escada marinheiro com gaiola, tubos de subida e descida com registro, poço com bomba centrífuga sob telheiro e o quadro de comando no poste"
+  },
+  {
+   "id": "brazilian_farm_diorama",
+   "name": "Brazilian farm diorama",
+   "section": "Diorama",
+   "description": "Farm diorama on a block of land with the soil layers showing on the sides: farmhouse, corral, grain warehouse and silos, soybean, sugarcane and coffee fields, center pivot, pond, dirt road and the machines at work",
+   "file": "models/brazilian_farm_diorama.glb",
+   "preview": "previews/brazilian_farm_diorama.png",
+   "triangles": 73560,
+   "size_kb": 9611.2,
+   "bounding_box_m": {
+    "width": 161.742,
+    "height": 45.5,
+    "depth": 121.29
+   },
+   "name_pt": "Maquete de fazenda brasileira",
+   "section_pt": "Maquete",
+   "description_pt": "Maquete de fazenda em um bloco de terra com as camadas do solo à mostra: sede, curral, armazém e silos, lavouras de soja, cana e café, pivô, açude, estrada de terra e as máquinas trabalhando"
+  }
+ ]
+}
