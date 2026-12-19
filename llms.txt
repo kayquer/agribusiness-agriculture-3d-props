@@ -1,6 +1,6 @@
 # Agribusiness & Agriculture 3D Props
 
-> 77 free low poly 3D models of Brazilian agribusiness and agriculture in glTF/GLB, public domain (CC0 1.0), by Kayque Rotondo. Real-world scale in meters, Y up, front +Z, vertex colors.
+> 82 free low poly 3D models of Brazilian agribusiness and agriculture in glTF/GLB, public domain (CC0 1.0), by Kayque Rotondo. Real-world scale in meters, Y up, front +Z, vertex colors.
 
 - Download page: https://kkyqr.itch.io/agribusiness-agriculture-3d-props
 - Source: https://github.com/kayquer/agribusiness-agriculture-3d-props
@@ -12,6 +12,7 @@
 - [Sugarcane road train](models/sugarcane_road_train.glb): Truck tractor with two cage trailers loaded with chopped cane, assembled as one model (26 m)
 - [Sugarcane harvester](models/sugarcane_harvester.glb): Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right
 - [Cane haul-out wagon](models/sugarcane_haul_out_wagon.glb): Tractor pulling the tall tipping wagon full of cane that runs beside the harvester
+- [Vinasse tanker truck](models/vinasse_tanker_truck.glb): Truck tractor and steel tanker for sugarcane fertigation, with a catwalk, ladder, three access hatches and a hose connected to the rear valve
 
 ## Grain and soybean
 
@@ -27,6 +28,7 @@
 - [Truck tipper at a grain intake](models/truck_tipper_grain_intake.glb): 12.8 m tipping platform raised by two telescopic rams, with a grain truck tilted back and pouring soybeans through its tailgate onto the intake pit grate; concrete base with ramp, hydraulic unit, operator booth, outgoing conveyor and a 10.6 m steel roof
 - [Soybean field plot](models/soybean_field_plot.glb): 20 × 20 m piece of crop field on red soil with no-till straw, 40 soybean rows 0.5 m apart and 0.6 m tall, and the dirt farm track with tire ruts and grass along the edge
 - [Corn field plot](models/corn_field_plot.glb): 16 × 16 m piece of crop field with 18 corn rows 0.9 m apart and 2.4 m tall, tassels on top, whole plants with ears and leaves at the edge, straw and the dirt farm track
+- [Truck scale with booth](models/truck_scale_with_booth.glb): Loaded grain truck on an 18 m concrete weighbridge with approach ramps, a weigh station booth, a display and a traffic light
 
 ## Cotton
 
@@ -47,6 +49,7 @@
 - [Cattle feedlot](models/cattle_feedlot.glb): 26 × 16 m feedlot: two dirt-floor pens with pipe fences, a long covered concrete feed bunk with the neck rail and feed, concrete apron, feed alley, a water trough on the divider, a shade cloth in each pen and nine Nelore steers
 - [Horses at a hitching rail](models/horses_at_hitching_rail.glb): Two horses tied by the halter to a wooden hitching rail: a dun with black mane and lower legs wearing a plain leather saddle and a bare grey, plus a board trough with corn (~6 × 5 m)
 - [Windmill water pump](models/windmill_water_pump.glb): 11 m farm windmill: galvanized lattice tower with a ladder, 3.2 m wheel with 18 blades, tail vane, pump rod and pump at the base, a round concrete water reservoir and a cattle water trough with a Nelore cow drinking
+- [Tractor with feed mixer wagon](models/tractor_with_feed_mixer_wagon.glb): Tractor towing a feed mixer with a flared tub, tapered vertical auger, side discharge chute and scale display on the drawbar
 
 ## Dairy, poultry and fish
 
@@ -99,6 +102,7 @@
 - [Tractor with round baler](models/tractor_with_round_baler.glb): Tractor pulling a round baler (pickup at the front, rounded chamber) with a freshly dropped hay bale behind
 - [Self-propelled sprayer](models/self_propelled_sprayer.glb): High-clearance sprayer with the cab at the front, white tank and the boom folded along the sides
 - [Sprayer with open boom](models/sprayer_with_open_boom.glb): The same sprayer with the truss boom open (30 m)
+- [Tractor with lime spreader](models/tractor_with_lime_spreader.glb): Tractor towing a tandem-axle agricultural lime spreader with a V-shaped hopper, slat conveyor and twin rear spinner discs with vanes
 
 ## Irrigation and energy
 
@@ -127,3 +131,4 @@
 ## Diorama
 
 - [Brazilian farm diorama](models/brazilian_farm_diorama.glb): Farm diorama on a block of land with the soil layers showing on the sides: farmhouse, corral, grain warehouse and silos, soybean, sugarcane and coffee fields, center pivot, pond, dirt road and the machines at work
+- [Soybean harvest diorama](models/soybean_harvest_front.glb): An 80 × 60 m cutaway of a soybean field at harvest, with standing soybeans, stubble, a combine unloading into a grain cart, a silo bag and a grain road train waiting on the dirt road

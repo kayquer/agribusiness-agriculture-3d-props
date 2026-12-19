@@ -1,20 +1,20 @@
-# Agribusiness & Agriculture 3D Props: 77 modelos low poly do agronegócio brasileiro (glTF/GLB, CC0)
+# Agribusiness & Agriculture 3D Props: 82 modelos low poly do agronegócio brasileiro (glTF/GLB, CC0)
 
 🇬🇧 [English](README.md) · 🇧🇷 **Português** · 🇪🇸 [Español](README.es.md)
 
 ![Maquete de fazenda brasileira low poly: canavial com a colhedora, soja com a colhedora descarregando, cafezal, armazém, curral, açude e as camadas do solo nos lados](docs/cover.jpg)
 
-**Agribusiness & Agriculture 3D Props** é um pacote gratuito de 77 modelos 3D low poly do agronegócio brasileiro, em escala real, prontos para jogos, simulações, visualização e material didático. Cobre cana-de-açúcar (4), grãos (12), algodão (2), pecuária (12), leite, aves e peixes (3), sítio (7), café (6), frutas e cacau (2), florestas (5), mudas e estufa (2), máquinas (6), irrigação e energia (4), aviação agrícola (2) e sede e beira de estrada (9), além de uma maquete de fazenda montada com os próprios modelos. Desenhos genéricos, sem marca de fabricante, texto ou logo; placas em branco.
+**Agribusiness & Agriculture 3D Props** é um pacote gratuito de 82 modelos 3D low poly do agronegócio brasileiro, em escala real, prontos para jogos, simulações, visualização e material didático. Cobre cana-de-açúcar (5), grãos (13), algodão (2), pecuária (13), leite, aves e peixes (3), sítio (7), café (6), frutas e cacau (2), florestas (5), mudas e estufa (2), máquinas (7), irrigação e energia (4), aviação agrícola (2) e sede e beira de estrada (9), além de duas maquetes montadas com os próprios modelos (uma fazenda e uma frente de colheita de soja). Desenhos genéricos, sem marca de fabricante, texto ou logo; placas em branco.
 
 ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/agribusiness-agriculture-3d-props)** (grátis, doação opcional)
 
-![Mosaico com os 77 modelos do pacote](docs/all-models.jpg)
+![Mosaico com os 82 modelos do pacote](docs/all-models.jpg)
 
 ## Resumo
 
 | | |
 |---|---|
-| Modelos | 77: cana-de-açúcar (4) · grãos (12) · algodão (2) · pecuária (12) · leite, aves e peixes (3) · sítio (7) · café (6) · frutas e cacau (2) · florestas (5) · mudas e estufa (2) · máquinas (6) · irrigação e energia (4) · aviação agrícola (2) · sede e beira de estrada (9) · maquete (1) |
+| Modelos | 82: cana-de-açúcar (5) · grãos (13) · algodão (2) · pecuária (13) · leite, aves e peixes (3) · sítio (7) · café (6) · frutas e cacau (2) · florestas (5) · mudas e estufa (2) · máquinas (7) · irrigação e energia (4) · aviação agrícola (2) · sede e beira de estrada (9) · maquete (2) |
 | Formato | glTF 2.0 binário (`.glb`), um modelo por arquivo, texturas embutidas (também em PNG em `textures/`) |
 | Triângulos | 104 a 73.560 por modelo |
 | Tamanho | 17,6 a 9.611,2 KB por arquivo |
@@ -30,7 +30,7 @@
 - As construções têm uma fundação que desce até 1,9 m abaixo do chão, para assentar em terreno irregular; o chão fica em y = 0.
 - Os talhões de lavoura (soja, milho, café, laranja, eucalipto) são blocos de uns 20 × 20 m que se repetem lado a lado para formar a plantação.
 - O pivô central é um lance só; no campo, repita o lance e a torre móvel ao longo de +X.
-- A maquete apoia a base em y = 0 (como numa mesa); a superfície da fazenda fica 12 m acima.
+- As maquetes apoiam a base em y = 0 (como numa mesa); a superfície fica 12 m acima na fazenda e 6 m acima na colheita de soja.
 
 ## Cana-de-açúcar
 
@@ -42,6 +42,7 @@
 | <img src="previews/sugarcane_road_train.png" width="120" alt="Caminhão canavieiro (treminhão)"> | **Caminhão canavieiro (treminhão)**<br>[`sugarcane_road_train.glb`](models/sugarcane_road_train.glb) | Cavalo mecânico com dois reboques de gaiola carregados de cana picada, montado inteiro (26 m) | 8.364 | 3,0 × 4,1 × 25,9 m | 1.093,8 KB |
 | <img src="previews/sugarcane_harvester.png" width="120" alt="Colhedora de cana"> | **Colhedora de cana**<br>[`sugarcane_harvester.glb`](models/sugarcane_harvester.glb) | Colhedora de esteiras com divisores de linha em espiral, cortador de pontas, cabine na frente, extrator de palha e o elevador de descarga para o lado direito | 1.046 | 4,8 × 5,5 × 11,0 m | 144,6 KB |
 | <img src="previews/sugarcane_haul_out_wagon.png" width="120" alt="Transbordo de cana"> | **Transbordo de cana**<br>[`sugarcane_haul_out_wagon.glb`](models/sugarcane_haul_out_wagon.glb) | Trator puxando o carrinho alto de caçamba basculante cheio de cana, que acompanha a colhedora | 3.046 | 3,2 × 3,4 × 9,9 m | 408,3 KB |
+| <img src="previews/vinasse_tanker_truck.png" width="120" alt="Caminhão-tanque de vinhaça"> | **Caminhão-tanque de vinhaça**<br>[`vinasse_tanker_truck.glb`](models/vinasse_tanker_truck.glb) | Cavalo mecânico e tanque de aço para fertirrigação com vinhaça, com passarela, escada, três bocas de visita e mangueira ligada à válvula traseira | 6.892 | 3,1 × 4,4 × 15,2 m | 900,6 KB |
 
 ## Grãos
 
@@ -61,6 +62,7 @@
 | <img src="previews/truck_tipper_grain_intake.png" width="120" alt="Tombador de caminhão na moega"> | **Tombador de caminhão na moega**<br>[`truck_tipper_grain_intake.glb`](models/truck_tipper_grain_intake.glb) | Plataforma basculante de 12,8 m erguida por dois pistões telescópicos, com um caminhão graneleiro inclinado despejando soja pela tampa traseira na grelha da moega; base de concreto com rampa, unidade hidráulica, guarita do operador, correia de saída e cobertura metálica de 10,6 m | 4.544 | 16,8 × 12,0 × 25,0 m | 603,5 KB |
 | <img src="previews/soybean_field_plot.png" width="120" alt="Talhão de soja"> | **Talhão de soja**<br>[`soybean_field_plot.glb`](models/soybean_field_plot.glb) | Pedaço de lavoura de 20 × 20 m em terra roxa com palhada de plantio direto, 40 linhas de soja a 0,5 m com 0,6 m de altura e o carreador batido com marcas de pneu e capim na beira | 5.842 | 23,3 × 0,9 × 23,2 m | 758,0 KB |
 | <img src="previews/corn_field_plot.png" width="120" alt="Talhão de milho"> | **Talhão de milho**<br>[`corn_field_plot.glb`](models/corn_field_plot.glb) | Pedaço de lavoura de 16 × 16 m com 18 linhas de milho a 0,9 m e 2,4 m de altura, pendões por cima, pés inteiros com espiga e folhas na beira, palhada e o carreador | 5.960 | 19,6 × 3,1 × 19,2 m | 773,2 KB |
+| <img src="previews/truck_scale_with_booth.png" width="120" alt="Balança rodoviária com guarita"> | **Balança rodoviária com guarita**<br>[`truck_scale_with_booth.glb`](models/truck_scale_with_booth.glb) | Carreta graneleira em pesagem na plataforma de concreto de 18 m, com duas rampas, guarita do balanceiro, visor e semáforo | 6.964 | 9,7 × 4,6 × 28,0 m | 917,9 KB |
 
 ## Algodão
 
@@ -89,6 +91,7 @@
 | <img src="previews/cattle_feedlot.png" width="120" alt="Confinamento de gado"> | **Confinamento de gado**<br>[`cattle_feedlot.glb`](models/cattle_feedlot.glb) | Confinamento de 26 × 16 m: duas baias de chão de terra com cerca de tubos, cocho de concreto comprido coberto com o canzil e o trato, pavimento de concreto, corredor de trato, bebedouro na divisa, sombrite em cada baia e nove bois nelore | 5.862 | 26,0 × 3,7 × 16,2 m | 764,5 KB |
 | <img src="previews/horses_at_hitching_rail.png" width="120" alt="Cavalos no palanque"> | **Cavalos no palanque**<br>[`horses_at_hitching_rail.glb`](models/horses_at_hitching_rail.glb) | Dois cavalos amarrados pelo cabresto no palanque de madeira: um baio de crina e canelas pretas com arreio simples de couro e um tordilho em pelo, mais o cocho de tábuas com milho (~6 × 5 m) | 1.326 | 6,2 × 2,0 × 4,8 m | 178,8 KB |
 | <img src="previews/windmill_water_pump.png" width="120" alt="Cata-vento de bombeamento"> | **Cata-vento de bombeamento**<br>[`windmill_water_pump.glb`](models/windmill_water_pump.glb) | Cata-vento de 11 m: torre treliçada galvanizada com escada, roda de 18 pás de 3,2 m, leme, haste e bomba na base, reservatório redondo de concreto com a água e o bebedouro do gado com uma vaca nelore bebendo | 2.160 | 12,6 × 10,8 × 6,7 m | 290,0 KB |
+| <img src="previews/tractor_with_feed_mixer_wagon.png" width="120" alt="Trator com vagão misturador de ração"> | **Trator com vagão misturador de ração**<br>[`tractor_with_feed_mixer_wagon.glb`](models/tractor_with_feed_mixer_wagon.glb) | Trator puxando um vagão de caixa trapezoidal com rosca vertical cônica, bica lateral de descarga e painel da balança na lança | 3.338 | 3,5 × 3,0 × 9,0 m | 442,6 KB |
 
 ## Leite, aves e peixes
 
@@ -169,6 +172,7 @@
 | <img src="previews/tractor_with_round_baler.png" width="120" alt="Trator com enfardadeira"> | **Trator com enfardadeira**<br>[`tractor_with_round_baler.glb`](models/tractor_with_round_baler.glb) | Trator puxando a enfardadeira de rolos (recolhedor na frente, câmara arredondada) e um rolo de feno recém-largado atrás | 2.704 | 2,9 × 2,9 × 10,7 m | 364,2 KB |
 | <img src="previews/self_propelled_sprayer.png" width="120" alt="Pulverizador autopropelido"> | **Pulverizador autopropelido**<br>[`self_propelled_sprayer.glb`](models/self_propelled_sprayer.glb) | Pulverizador de rodas altas com cabine na frente, tanque branco e a barra dobrada nos lados | 1.640 | 3,3 × 4,0 × 6,1 m | 220,0 KB |
 | <img src="previews/sprayer_with_open_boom.png" width="120" alt="Pulverizador com a barra aberta"> | **Pulverizador com a barra aberta**<br>[`sprayer_with_open_boom.glb`](models/sprayer_with_open_boom.glb) | O mesmo pulverizador com a barra treliçada aberta (30 m) | 1.764 | 30,0 × 4,0 × 6,0 m | 236,0 KB |
+| <img src="previews/tractor_with_lime_spreader.png" width="120" alt="Trator com distribuidor de calcário"> | **Trator com distribuidor de calcário**<br>[`tractor_with_lime_spreader.glb`](models/tractor_with_lime_spreader.glb) | Trator com carreta de dois eixos para distribuição de calcário, tremonha em V, esteira de travessas e dois discos traseiros com palhetas | 4.246 | 3,1 × 3,0 × 11,8 m | 559,6 KB |
 
 ## Irrigação e energia
 
@@ -213,6 +217,7 @@
 | Prévia | Modelo | Descrição | Triângulos | Tamanho (L × A × P) | Arquivo |
 |---|---|---|---|---|---|
 | <img src="previews/brazilian_farm_diorama.png" width="120" alt="Maquete de fazenda brasileira"> | **Maquete de fazenda brasileira**<br>[`brazilian_farm_diorama.glb`](models/brazilian_farm_diorama.glb) | Maquete de fazenda em um bloco de terra com as camadas do solo à mostra: sede, curral, armazém e silos, lavouras de soja, cana e café, pivô, açude, estrada de terra e as máquinas trabalhando | 73.560 | 161,7 × 45,5 × 121,3 m | 9.611,2 KB |
+| <img src="previews/soybean_harvest_front.png" width="120" alt="Frente de colheita de soja"> | **Frente de colheita de soja**<br>[`soybean_harvest_front.glb`](models/soybean_harvest_front.glb) | Maquete de 80 × 60 m com as camadas do solo à mostra, soja madura e palhada, colhedora descarregando na carreta graneleira, silo-bolsa e bitrem na estrada de terra | 34.326 | 80,4 × 13,1 × 60,4 m | 4.463,0 KB |
 
 ## Perguntas frequentes
 

@@ -5,7 +5,7 @@
  "units": "meters",
  "up_axis": "Y",
  "front": "+Z",
- "count": 77,
+ "count": 82,
  "models": [
   {
    "id": "sugarcane_mill",
@@ -78,6 +78,24 @@
    "name_pt": "Transbordo de cana",
    "section_pt": "Cana-de-açúcar",
    "description_pt": "Trator puxando o carrinho alto de caçamba basculante cheio de cana, que acompanha a colhedora"
+  },
+  {
+   "id": "vinasse_tanker_truck",
+   "name": "Vinasse tanker truck",
+   "section": "Sugarcane and ethanol",
+   "description": "Truck tractor and steel tanker for sugarcane fertigation, with a catwalk, ladder, three access hatches and a hose connected to the rear valve",
+   "file": "models/vinasse_tanker_truck.glb",
+   "preview": "previews/vinasse_tanker_truck.png",
+   "triangles": 6892,
+   "size_kb": 900.6,
+   "bounding_box_m": {
+    "width": 3.12,
+    "height": 4.438,
+    "depth": 15.227
+   },
+   "name_pt": "Caminhão-tanque de vinhaça",
+   "section_pt": "Cana-de-açúcar",
+   "description_pt": "Cavalo mecânico e tanque de aço para fertirrigação com vinhaça, com passarela, escada, três bocas de visita e mangueira ligada à válvula traseira"
   },
   {
    "id": "combine_harvester",
@@ -294,6 +312,24 @@
    "name_pt": "Talhão de milho",
    "section_pt": "Grãos",
    "description_pt": "Pedaço de lavoura de 16 × 16 m com 18 linhas de milho a 0,9 m e 2,4 m de altura, pendões por cima, pés inteiros com espiga e folhas na beira, palhada e o carreador"
+  },
+  {
+   "id": "truck_scale_with_booth",
+   "name": "Truck scale with booth",
+   "section": "Grain and soybean",
+   "description": "Loaded grain truck on an 18 m concrete weighbridge with approach ramps, a weigh station booth, a display and a traffic light",
+   "file": "models/truck_scale_with_booth.glb",
+   "preview": "previews/truck_scale_with_booth.png",
+   "triangles": 6964,
+   "size_kb": 917.9,
+   "bounding_box_m": {
+    "width": 9.72,
+    "height": 4.62,
+    "depth": 28
+   },
+   "name_pt": "Balança rodoviária com guarita",
+   "section_pt": "Grãos",
+   "description_pt": "Carreta graneleira em pesagem na plataforma de concreto de 18 m, com duas rampas, guarita do balanceiro, visor e semáforo"
   },
   {
    "id": "cotton_picker_round_module",
@@ -546,6 +582,24 @@
    "name_pt": "Cata-vento de bombeamento",
    "section_pt": "Pecuária",
    "description_pt": "Cata-vento de 11 m: torre treliçada galvanizada com escada, roda de 18 pás de 3,2 m, leme, haste e bomba na base, reservatório redondo de concreto com a água e o bebedouro do gado com uma vaca nelore bebendo"
+  },
+  {
+   "id": "tractor_with_feed_mixer_wagon",
+   "name": "Tractor with feed mixer wagon",
+   "section": "Beef cattle",
+   "description": "Tractor towing a feed mixer with a flared tub, tapered vertical auger, side discharge chute and scale display on the drawbar",
+   "file": "models/tractor_with_feed_mixer_wagon.glb",
+   "preview": "previews/tractor_with_feed_mixer_wagon.png",
+   "triangles": 3338,
+   "size_kb": 442.6,
+   "bounding_box_m": {
+    "width": 3.49,
+    "height": 3.009,
+    "depth": 8.95
+   },
+   "name_pt": "Trator com vagão misturador de ração",
+   "section_pt": "Pecuária",
+   "description_pt": "Trator puxando um vagão de caixa trapezoidal com rosca vertical cônica, bica lateral de descarga e painel da balança na lança"
   },
   {
    "id": "poultry_house_broiler_barn",
@@ -1106,6 +1160,24 @@
    "description_pt": "O mesmo pulverizador com a barra treliçada aberta (30 m)"
   },
   {
+   "id": "tractor_with_lime_spreader",
+   "name": "Tractor with lime spreader",
+   "section": "Machinery",
+   "description": "Tractor towing a tandem-axle agricultural lime spreader with a V-shaped hopper, slat conveyor and twin rear spinner discs with vanes",
+   "file": "models/tractor_with_lime_spreader.glb",
+   "preview": "previews/tractor_with_lime_spreader.png",
+   "triangles": 4246,
+   "size_kb": 559.6,
+   "bounding_box_m": {
+    "width": 3.08,
+    "height": 3.009,
+    "depth": 11.83
+   },
+   "name_pt": "Trator com distribuidor de calcário",
+   "section_pt": "Máquinas",
+   "description_pt": "Trator com carreta de dois eixos para distribuição de calcário, tremonha em V, esteira de travessas e dois discos traseiros com palhetas"
+  },
+  {
    "id": "center_pivot_irrigation",
    "name": "Center pivot (one span)",
    "section": "Irrigation and energy",
@@ -1392,6 +1464,24 @@
    "name_pt": "Maquete de fazenda brasileira",
    "section_pt": "Maquete",
    "description_pt": "Maquete de fazenda em um bloco de terra com as camadas do solo à mostra: sede, curral, armazém e silos, lavouras de soja, cana e café, pivô, açude, estrada de terra e as máquinas trabalhando"
+  },
+  {
+   "id": "soybean_harvest_front",
+   "name": "Soybean harvest diorama",
+   "section": "Diorama",
+   "description": "An 80 × 60 m cutaway of a soybean field at harvest, with standing soybeans, stubble, a combine unloading into a grain cart, a silo bag and a grain road train waiting on the dirt road",
+   "file": "models/soybean_harvest_front.glb",
+   "preview": "previews/soybean_harvest_front.png",
+   "triangles": 34326,
+   "size_kb": 4463,
+   "bounding_box_m": {
+    "width": 80.4,
+    "height": 13.053,
+    "depth": 60.4
+   },
+   "name_pt": "Frente de colheita de soja",
+   "section_pt": "Maquete",
+   "description_pt": "Maquete de 80 × 60 m com as camadas do solo à mostra, soja madura e palhada, colhedora descarregando na carreta graneleira, silo-bolsa e bitrem na estrada de terra"
   }
  ]
 }

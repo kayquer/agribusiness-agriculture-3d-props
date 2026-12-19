@@ -1,20 +1,20 @@
-# Agribusiness & Agriculture 3D Props: 77 low poly Brazilian farm models (glTF/GLB, CC0)
+# Agribusiness & Agriculture 3D Props: 82 low poly Brazilian farm models (glTF/GLB, CC0)
 
 🇬🇧 **English** · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Low poly Brazilian farm diorama: sugarcane field with the harvester, soybean field with the combine unloading, coffee rows, grain warehouse, corral, pond and the soil layers on the sides](docs/cover.jpg)
 
-**Agribusiness & Agriculture 3D Props** is a free pack of 77 low poly 3D models of Brazilian agribusiness and agriculture, at real-world scale, ready for games, simulations, visualization and teaching material. It covers sugarcane and ethanol (4), grain and soybean (12), cotton (2), beef cattle (12), dairy, poultry and fish (3), smallholding (7), coffee (6), fruit and cocoa (2), forestry (5), seedlings and greenhouse (2), machinery (6), irrigation and energy (4), agricultural aviation (2) and farmstead and roadside (9), plus a farm diorama built from the pack's own models. Generic designs with no manufacturer branding, text or logos; signs are blank.
+**Agribusiness & Agriculture 3D Props** is a free pack of 82 low poly 3D models of Brazilian agribusiness and agriculture, at real-world scale, ready for games, simulations, visualization and teaching material. It covers sugarcane and ethanol (5), grain and soybean (13), cotton (2), beef cattle (13), dairy, poultry and fish (3), smallholding (7), coffee (6), fruit and cocoa (2), forestry (5), seedlings and greenhouse (2), machinery (7), irrigation and energy (4), agricultural aviation (2) and farmstead and roadside (9), plus two dioramas built from the pack's own models (a farm and a soybean harvest front). Generic designs with no manufacturer branding, text or logos; signs are blank.
 
 ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/agribusiness-agriculture-3d-props)** (free, optional donation)
 
-![Mosaic with the 77 models in the pack](docs/all-models.jpg)
+![Mosaic with the 82 models in the pack](docs/all-models.jpg)
 
 ## At a glance
 
 | | |
 |---|---|
-| Models | 77: sugarcane and ethanol (4) · grain and soybean (12) · cotton (2) · beef cattle (12) · dairy, poultry and fish (3) · smallholding (7) · coffee (6) · fruit and cocoa (2) · forestry (5) · seedlings and greenhouse (2) · machinery (6) · irrigation and energy (4) · agricultural aviation (2) · farmstead and roadside (9) · diorama (1) |
+| Models | 82: sugarcane and ethanol (5) · grain and soybean (13) · cotton (2) · beef cattle (13) · dairy, poultry and fish (3) · smallholding (7) · coffee (6) · fruit and cocoa (2) · forestry (5) · seedlings and greenhouse (2) · machinery (7) · irrigation and energy (4) · agricultural aviation (2) · farmstead and roadside (9) · diorama (2) |
 | Format | binary glTF 2.0 (`.glb`), one model per file, textures embedded (also as PNG in `textures/`) |
 | Triangles | 104 to 73,560 per model |
 | File size | 17.6 to 9,611.2 KB |
@@ -30,7 +30,7 @@
 - Buildings have a foundation that goes up to 1.9 m below ground, so they sit well on uneven terrain; ground level is y = 0.
 - Field plots (soybean, corn, coffee, orange, eucalyptus) are blocks of about 20 × 20 m that tile side by side to make a whole plantation.
 - The center pivot is a single span; for a full field, repeat the span and drive tower along +X.
-- The diorama rests its base at y = 0 (like on a table); the farm surface sits 12 m above it.
+- The dioramas rest their base at y = 0 (like on a table); the surface sits 12 m above it on the farm and 6 m above it on the soybean harvest.
 
 ## Sugarcane and ethanol
 
@@ -42,6 +42,7 @@
 | <img src="previews/sugarcane_road_train.png" width="120" alt="Sugarcane road train"> | **Sugarcane road train**<br>[`sugarcane_road_train.glb`](models/sugarcane_road_train.glb) | Truck tractor with two cage trailers loaded with chopped cane, assembled as one model (26 m) | 8,364 | 3.0 × 4.1 × 25.9 m | 1,093.8 KB |
 | <img src="previews/sugarcane_harvester.png" width="120" alt="Sugarcane harvester"> | **Sugarcane harvester**<br>[`sugarcane_harvester.glb`](models/sugarcane_harvester.glb) | Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right | 1,046 | 4.8 × 5.5 × 11.0 m | 144.6 KB |
 | <img src="previews/sugarcane_haul_out_wagon.png" width="120" alt="Cane haul-out wagon"> | **Cane haul-out wagon**<br>[`sugarcane_haul_out_wagon.glb`](models/sugarcane_haul_out_wagon.glb) | Tractor pulling the tall tipping wagon full of cane that runs beside the harvester | 3,046 | 3.2 × 3.4 × 9.9 m | 408.3 KB |
+| <img src="previews/vinasse_tanker_truck.png" width="120" alt="Vinasse tanker truck"> | **Vinasse tanker truck**<br>[`vinasse_tanker_truck.glb`](models/vinasse_tanker_truck.glb) | Truck tractor and steel tanker for sugarcane fertigation, with a catwalk, ladder, three access hatches and a hose connected to the rear valve | 6,892 | 3.1 × 4.4 × 15.2 m | 900.6 KB |
 
 ## Grain and soybean
 
@@ -61,6 +62,7 @@
 | <img src="previews/truck_tipper_grain_intake.png" width="120" alt="Truck tipper at a grain intake"> | **Truck tipper at a grain intake**<br>[`truck_tipper_grain_intake.glb`](models/truck_tipper_grain_intake.glb) | 12.8 m tipping platform raised by two telescopic rams, with a grain truck tilted back and pouring soybeans through its tailgate onto the intake pit grate; concrete base with ramp, hydraulic unit, operator booth, outgoing conveyor and a 10.6 m steel roof | 4,544 | 16.8 × 12.0 × 25.0 m | 603.5 KB |
 | <img src="previews/soybean_field_plot.png" width="120" alt="Soybean field plot"> | **Soybean field plot**<br>[`soybean_field_plot.glb`](models/soybean_field_plot.glb) | 20 × 20 m piece of crop field on red soil with no-till straw, 40 soybean rows 0.5 m apart and 0.6 m tall, and the dirt farm track with tire ruts and grass along the edge | 5,842 | 23.3 × 0.9 × 23.2 m | 758.0 KB |
 | <img src="previews/corn_field_plot.png" width="120" alt="Corn field plot"> | **Corn field plot**<br>[`corn_field_plot.glb`](models/corn_field_plot.glb) | 16 × 16 m piece of crop field with 18 corn rows 0.9 m apart and 2.4 m tall, tassels on top, whole plants with ears and leaves at the edge, straw and the dirt farm track | 5,960 | 19.6 × 3.1 × 19.2 m | 773.2 KB |
+| <img src="previews/truck_scale_with_booth.png" width="120" alt="Truck scale with booth"> | **Truck scale with booth**<br>[`truck_scale_with_booth.glb`](models/truck_scale_with_booth.glb) | Loaded grain truck on an 18 m concrete weighbridge with approach ramps, a weigh station booth, a display and a traffic light | 6,964 | 9.7 × 4.6 × 28.0 m | 917.9 KB |
 
 ## Cotton
 
@@ -89,6 +91,7 @@
 | <img src="previews/cattle_feedlot.png" width="120" alt="Cattle feedlot"> | **Cattle feedlot**<br>[`cattle_feedlot.glb`](models/cattle_feedlot.glb) | 26 × 16 m feedlot: two dirt-floor pens with pipe fences, a long covered concrete feed bunk with the neck rail and feed, concrete apron, feed alley, a water trough on the divider, a shade cloth in each pen and nine Nelore steers | 5,862 | 26.0 × 3.7 × 16.2 m | 764.5 KB |
 | <img src="previews/horses_at_hitching_rail.png" width="120" alt="Horses at a hitching rail"> | **Horses at a hitching rail**<br>[`horses_at_hitching_rail.glb`](models/horses_at_hitching_rail.glb) | Two horses tied by the halter to a wooden hitching rail: a dun with black mane and lower legs wearing a plain leather saddle and a bare grey, plus a board trough with corn (~6 × 5 m) | 1,326 | 6.2 × 2.0 × 4.8 m | 178.8 KB |
 | <img src="previews/windmill_water_pump.png" width="120" alt="Windmill water pump"> | **Windmill water pump**<br>[`windmill_water_pump.glb`](models/windmill_water_pump.glb) | 11 m farm windmill: galvanized lattice tower with a ladder, 3.2 m wheel with 18 blades, tail vane, pump rod and pump at the base, a round concrete water reservoir and a cattle water trough with a Nelore cow drinking | 2,160 | 12.6 × 10.8 × 6.7 m | 290.0 KB |
+| <img src="previews/tractor_with_feed_mixer_wagon.png" width="120" alt="Tractor with feed mixer wagon"> | **Tractor with feed mixer wagon**<br>[`tractor_with_feed_mixer_wagon.glb`](models/tractor_with_feed_mixer_wagon.glb) | Tractor towing a feed mixer with a flared tub, tapered vertical auger, side discharge chute and scale display on the drawbar | 3,338 | 3.5 × 3.0 × 9.0 m | 442.6 KB |
 
 ## Dairy, poultry and fish
 
@@ -169,6 +172,7 @@
 | <img src="previews/tractor_with_round_baler.png" width="120" alt="Tractor with round baler"> | **Tractor with round baler**<br>[`tractor_with_round_baler.glb`](models/tractor_with_round_baler.glb) | Tractor pulling a round baler (pickup at the front, rounded chamber) with a freshly dropped hay bale behind | 2,704 | 2.9 × 2.9 × 10.7 m | 364.2 KB |
 | <img src="previews/self_propelled_sprayer.png" width="120" alt="Self-propelled sprayer"> | **Self-propelled sprayer**<br>[`self_propelled_sprayer.glb`](models/self_propelled_sprayer.glb) | High-clearance sprayer with the cab at the front, white tank and the boom folded along the sides | 1,640 | 3.3 × 4.0 × 6.1 m | 220.0 KB |
 | <img src="previews/sprayer_with_open_boom.png" width="120" alt="Sprayer with open boom"> | **Sprayer with open boom**<br>[`sprayer_with_open_boom.glb`](models/sprayer_with_open_boom.glb) | The same sprayer with the truss boom open (30 m) | 1,764 | 30.0 × 4.0 × 6.0 m | 236.0 KB |
+| <img src="previews/tractor_with_lime_spreader.png" width="120" alt="Tractor with lime spreader"> | **Tractor with lime spreader**<br>[`tractor_with_lime_spreader.glb`](models/tractor_with_lime_spreader.glb) | Tractor towing a tandem-axle agricultural lime spreader with a V-shaped hopper, slat conveyor and twin rear spinner discs with vanes | 4,246 | 3.1 × 3.0 × 11.8 m | 559.6 KB |
 
 ## Irrigation and energy
 
@@ -213,6 +217,7 @@
 | Preview | Model | Description | Triangles | Size (W × H × D) | File |
 |---|---|---|---|---|---|
 | <img src="previews/brazilian_farm_diorama.png" width="120" alt="Brazilian farm diorama"> | **Brazilian farm diorama**<br>[`brazilian_farm_diorama.glb`](models/brazilian_farm_diorama.glb) | Farm diorama on a block of land with the soil layers showing on the sides: farmhouse, corral, grain warehouse and silos, soybean, sugarcane and coffee fields, center pivot, pond, dirt road and the machines at work | 73,560 | 161.7 × 45.5 × 121.3 m | 9,611.2 KB |
+| <img src="previews/soybean_harvest_front.png" width="120" alt="Soybean harvest diorama"> | **Soybean harvest diorama**<br>[`soybean_harvest_front.glb`](models/soybean_harvest_front.glb) | An 80 × 60 m cutaway of a soybean field at harvest, with standing soybeans, stubble, a combine unloading into a grain cart, a silo bag and a grain road train waiting on the dirt road | 34,326 | 80.4 × 13.1 × 60.4 m | 4,463.0 KB |
 
 ## FAQ
 
